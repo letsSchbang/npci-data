@@ -25,11 +25,11 @@ All files are in [`data/upi/`](data/upi). Each row has a `period` column (`YYYY-
 | [`upi_psp_payer.csv`](data/upi/upi_psp_payer.csv) | Volume, approval, business-decline and technical-decline rates for the top payer PSP banks. | 2022-01 to 2026-11 | 885 |
 | [`upi_psp_payee.csv`](data/upi/upi_psp_payee.csv) | Volume, approval, business-decline and technical-decline rates for the top payee PSP banks. | 2022-01 to 2026-11 | 885 |
 | [`upi_chargeback.csv`](data/upi/upi_chargeback.csv) | Transactions, chargebacks received, re-presented and accepted, per beneficiary bank. | 2022-01 to 2026-10 | 23,445 |
-| [`upi_credit_line_apps.csv`](data/upi/upi_credit_line_apps.csv) | Credit-line-on-UPI transactions per app (from 2025). | 2026-09 to 2026-11 | 18 |
-| [`upi_credit_line_issuers.csv`](data/upi/upi_credit_line_issuers.csv) | Credit-line-on-UPI transactions per issuing bank (from 2025). | 2026-09 to 2026-11 | 18 |
-| [`upi_circle_apps.csv`](data/upi/upi_circle_apps.csv) | UPI Circle (delegated payments) transactions per app (from 2025). | 2026-09 to 2026-11 | 15 |
-| [`upi_bioauth_apps.csv`](data/upi/upi_bioauth_apps.csv) | Biometric-authenticated UPI transactions per app (from 2025). | 2026-09 to 2026-11 | 50 |
-| [`upi_lite_apps.csv`](data/upi/upi_lite_apps.csv) | UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app (from 2025). | 2026-09 to 2026-11 | 33 |
+| [`upi_credit_line_apps.csv`](data/upi/upi_credit_line_apps.csv) | Credit-line-on-UPI transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 18 |
+| [`upi_credit_line_issuers.csv`](data/upi/upi_credit_line_issuers.csv) | Credit-line-on-UPI transactions per issuing bank. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 18 |
+| [`upi_circle_apps.csv`](data/upi/upi_circle_apps.csv) | UPI Circle (delegated payments) transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 15 |
+| [`upi_bioauth_apps.csv`](data/upi/upi_bioauth_apps.csv) | Biometric-authenticated UPI transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 50 |
+| [`upi_lite_apps.csv`](data/upi/upi_lite_apps.csv) | UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 33 |
 <!-- datasets:end -->
 
 Column descriptions, with NPCI's original header text, are in [`datapackage.json`](datapackage.json) (a [Frictionless Data Package](https://datapackage.org/)) and [`data/manifest.json`](data/manifest.json).
@@ -65,7 +65,7 @@ Or open any CSV in Excel or Google Sheets.
 - **Names change over time.** Banks and apps appear under slightly different names across months (for example "State Bank Of India" and "State Bank of India"). Some app names carry NPCI's footnote markers such as `#`. They are kept as NPCI published them.
 - **Some rows are subtotals.** `upi_mcc.csv` includes NPCI's "Others" and "Total" rows for the "All Other Categories" group, with an empty `mcc`. Filter them out before summing.
 - **NPCI sometimes lists the same name twice in a month.** A few apps appear twice in `upi_apps.csv` for the same month with different figures (for example two "Bajaj Finserv" rows in February 2023). Both rows are kept as published.
-- **Not every table goes back the same distance.** NPCI's ecosystem tables start in January 2022; credit lines, UPI Circle, biometric and UPI Lite tables start in 2025. Gaps are months where NPCI's site returns no data.
+- **Not every table goes back the same distance.** NPCI's ecosystem tables start in January 2022. For credit lines, UPI Circle, biometric authentication and UPI Lite, NPCI's site only serves the last few months (September 2026 onward when this repository started). This repository keeps every month it has fetched, so these files will grow over time even after NPCI stops showing older months. Gaps are months where NPCI's site returns no data.
 - **Partial months are excluded.** `upi_monthly.csv` only includes completed months.
 
 ## How it works

@@ -344,7 +344,7 @@
   },
   "upi_credit_line_apps": {
     "title": "Credit lines on UPI, by app",
-    "description": "Credit-line-on-UPI transactions per app (from 2025).",
+    "description": "Credit-line-on-UPI transactions per app. NPCI only serves recent months; this repo keeps each month once fetched.",
     "file": "data/upi/upi_credit_line_apps.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "credit-line",
@@ -365,7 +365,7 @@
   },
   "upi_credit_line_issuers": {
     "title": "Credit lines on UPI, by issuer",
-    "description": "Credit-line-on-UPI transactions per issuing bank (from 2025).",
+    "description": "Credit-line-on-UPI transactions per issuing bank. NPCI only serves recent months; this repo keeps each month once fetched.",
     "file": "data/upi/upi_credit_line_issuers.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "credit-line",
@@ -386,7 +386,7 @@
   },
   "upi_circle_apps": {
     "title": "UPI Circle, by app",
-    "description": "UPI Circle (delegated payments) transactions per app (from 2025).",
+    "description": "UPI Circle (delegated payments) transactions per app. NPCI only serves recent months; this repo keeps each month once fetched.",
     "file": "data/upi/upi_circle_apps.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "circle",
@@ -407,7 +407,7 @@
   },
   "upi_bioauth_apps": {
     "title": "Biometric authentication, by app",
-    "description": "Biometric-authenticated UPI transactions per app (from 2025).",
+    "description": "Biometric-authenticated UPI transactions per app. NPCI only serves recent months; this repo keeps each month once fetched.",
     "file": "data/upi/upi_bioauth_apps.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "bioauth",
@@ -428,7 +428,7 @@
   },
   "upi_lite_apps": {
     "title": "UPI Lite, by app",
-    "description": "UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app (from 2025).",
+    "description": "UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app. NPCI only serves recent months; this repo keeps each month once fetched.",
     "file": "data/upi/upi_lite_apps.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "lite",
