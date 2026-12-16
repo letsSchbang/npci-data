@@ -109,10 +109,32 @@ async def fetch_ecosystem(client: NPCIClient, ds: D.Dataset, ym) -> tuple[list[t
         return None
     cols = header_columns(data.get("table_headers"))
     rows = clean_rows(raw, period_str(ym), cols)
-    if ds.tab == "statewise-statistic":
-        for r in rows:
-            r["level"] = "district" if r.get("district") not in (None, "") else "state"
     return cols, rows
+
+
+def tidy_statewise(rows: list[dict]) -> None:
+    """Set each row's level. NPCI sends the Unclassified total as a state row in most
+    months, but in some as a district row with district '(BLANK)'; keep it a state row."""
+    for r in rows:
+        if str(r.get("state_union_territory") or "").lower().startswith("unclassified") \
+                and str(r.get("district") or "").strip().upper() in ("", "(BLANK)", "BLANK"):
+            r["district"] = None
+        r["level"] = "district" if r.get("district") not in (None, "") else "state"
+
+
+def tidy_mcc(rows: list[dict]) -> None:
+    """NPCI changes the casing and spacing of MCC descriptions between months
+    (e.g. Title Case with typos in Apr-Aug 2025). Use the latest wording for each code."""
+    latest = {}
+    for r in sorted(rows, key=lambda r: r["period"]):
+        if r.get("mcc") and r.get("description"):
+            latest[r["mcc"]] = r["description"]
+    for r in rows:
+        if r.get("mcc") in latest:
+            r["description"] = latest[r["mcc"]]
+
+
+POST = {"upi_statewise": tidy_statewise, "upi_mcc": tidy_mcc}
 
 
 async def fetch_product_fy(client: NPCIClient, fy_start: int):
@@ -177,6 +199,10 @@ async def update_ecosystem(client, ds, state, today, full, refresh):
     for p in sorted(fetched):
         kept.extend(fetched[p])
     kept.sort(key=lambda r: r["period"])
+    if ds.name in POST:
+        POST[ds.name](kept)
+        if ds.name == "upi_statewise":
+            fresh_cols.append("level")
     columns = merge_columns(columns, list(dict.fromkeys(fresh_cols)))
     rows_out, columns = finalize(kept, columns)
     changed = write_csv(path, columns, rows_out)

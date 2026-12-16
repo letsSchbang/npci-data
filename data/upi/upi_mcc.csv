@@ -1208,159 +1208,159 @@ period,type,mcc,description,volume_in_mn,value_in_cr
 2025-03,All Other Categories,5651,Family clothing shops,52.7,4906.57
 2025-03,All Other Categories,Others,Others,2098.12,305807.04
 2025-03,All Other Categories,,Total,11461.06,670410.55
-2025-04,High Transacting Categories,5411,Groceries And Supermarkets,2699.03,60073.81
+2025-04,High Transacting Categories,5411,Groceries and supermarkets,2699.03,60073.81
 2025-04,High Transacting Categories,5816,Digital Goods: Games,505.37,10530.66
-2025-04,High Transacting Categories,5814,Fast Food Restaurants,1104.47,13153.73
-2025-04,High Transacting Categories,5812,Eating Places And Restaurants,1072.96,17279.32
-2025-04,High Transacting Categories,4814,"Telecommunication Services, Including Local And Long Distance Calls, Credit Card Calls,Callsthrough Use Of Magnetic Stripe Reading Telephones And Faxes",857.14,19323.48
-2025-04,High Transacting Categories,5541,Service Stations (With Or Without Ancillary Services),552.20,33921.33
-2025-04,High Transacting Categories,5993,Cigar Shops And Stands,270.99,1750.68
+2025-04,High Transacting Categories,5814,Fast food restaurants,1104.47,13153.73
+2025-04,High Transacting Categories,5812,Eating places and restaurants,1072.96,17279.32
+2025-04,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",857.14,19323.48
+2025-04,High Transacting Categories,5541,Service stations (with or without ancillary services),552.20,33921.33
+2025-04,High Transacting Categories,5993,Cigar shops and stands,270.99,1750.68
 2025-04,High Transacting Categories,5462,Bakeries,240.61,3540.67
-2025-04,High Transacting Categories,5912,Drug Stores And Pharmacies,239.03,9654.27
+2025-04,High Transacting Categories,5912,Drug stores and pharmacies,239.03,9654.27
 2025-04,High Transacting Categories,5451,Dairies,172.16,4354.63
-2025-04,Medium Transacting Categories,4900,"Utilities Electric, Gas, Water And Sanitary",162.21,18060.74
-2025-04,Medium Transacting Categories,7322,Debt Collection Agencies,135.74,80788.65
-2025-04,Medium Transacting Categories,5921,"Package Shops Beer, Wine And Liquor",109.02,4681.52
-2025-04,Medium Transacting Categories,5441,"Candy, Nut And Confectionery Shops",100.88,1814.70
-2025-04,Medium Transacting Categories,9399,Government Services Not Elsewhere Classified,89.50,8932.49
-2025-04,Medium Transacting Categories,5813,"Drinking Places (Alcoholic Beverages) Bars, Taverns, Night-Clubs, Cocktail Lounges And Discothques",88.04,3446.07
-2025-04,Medium Transacting Categories,5422,Freezer And Locker Meat Provisioners,87.58,2892.29
-2025-04,Medium Transacting Categories,5732,Electronics Shops,78.35,11034.98
-2025-04,Medium Transacting Categories,5691,Mens And Womens Clothing Shops,77.90,10400.23
+2025-04,Medium Transacting Categories,4900,"Utilities electric, gas, water and sanitary",162.21,18060.74
+2025-04,Medium Transacting Categories,7322,Debt collection agencies,135.74,80788.65
+2025-04,Medium Transacting Categories,5921,"Package shops beer, wine and liquor",109.02,4681.52
+2025-04,Medium Transacting Categories,5441,"Candy, nut and confectionery shops",100.88,1814.70
+2025-04,Medium Transacting Categories,9399,Government services not elsewhere classified,89.50,8932.49
+2025-04,Medium Transacting Categories,5813,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",88.04,3446.07
+2025-04,Medium Transacting Categories,5422,Freezer and locker meat provisioners,87.58,2892.29
+2025-04,Medium Transacting Categories,5732,Electronics shops,78.35,11034.98
+2025-04,Medium Transacting Categories,5691,Mens and womens clothing shops,77.90,10400.23
 2025-04,Medium Transacting Categories,5262,Online Marketplaces,75.76,5170.52
-2025-04,All Other Categories,7622,Electronics Repair Shops,71.92,2212.60
-2025-04,All Other Categories,7230,Beauty And Barber Shops,71.68,2122.10
-2025-04,All Other Categories,5137,"Mens, Womens And Childrens Uniforms And Commercial Clothing",70.21,7402.00
-2025-04,All Other Categories,4112,Passenger Railways,68.46,3807.00
-2025-04,All Other Categories,5412,Purchase Of Digital Gold,68.40,978.24
-2025-04,All Other Categories,5311,Department Stores,64.10,4306.86
-2025-04,All Other Categories,4121,Taxi-Cabs And Limousines,61.50,1173.21
-2025-04,All Other Categories,5331,Variety Stores,60.50,3435.06
-2025-04,All Other Categories,6211,Securities Brokers And Dealers,53.65,48902.82
+2025-04,All Other Categories,7622,Electronics repair shops,71.92,2212.60
+2025-04,All Other Categories,7230,Beauty and barber shops,71.68,2122.10
+2025-04,All Other Categories,5137,"Mens, womens and childrens uniforms and commercial clothing",70.21,7402.00
+2025-04,All Other Categories,4112,Passenger railways,68.46,3807.00
+2025-04,All Other Categories,5412,Purchase of digital gold,68.40,978.24
+2025-04,All Other Categories,5311,Department stores,64.10,4306.86
+2025-04,All Other Categories,4121,Taxi-cabs and limousines,61.50,1173.21
+2025-04,All Other Categories,5331,Variety stores,60.50,3435.06
+2025-04,All Other Categories,6211,Securities brokers and dealers,53.65,48902.82
 2025-04,All Other Categories,Others,Others,2044.24,268417.13
 2025-04,All Other Categories,,Total,11353.60,663561.79
-2025-05,High Transacting Categories,5814,Fast Food Restaurants,1160.30,14132.00
-2025-05,High Transacting Categories,5411,Groceries And Supermarkets,2826.09,64483.81
-2025-05,High Transacting Categories,5812,Eating Places And Restaurants,1133.93,18755.38
-2025-05,High Transacting Categories,5541,Service Stations (With Or Without Ancillary Services),590.57,36592.74
-2025-05,High Transacting Categories,4814,"Telecommunication Services, Including Local And Long Distance Calls, Credit Card Calls,Callsthrough Use Of Magnetic Stripe Reading Telephones And Faxes",879.66,19907.48
+2025-05,High Transacting Categories,5814,Fast food restaurants,1160.30,14132.00
+2025-05,High Transacting Categories,5411,Groceries and supermarkets,2826.09,64483.81
+2025-05,High Transacting Categories,5812,Eating places and restaurants,1133.93,18755.38
+2025-05,High Transacting Categories,5541,Service stations (with or without ancillary services),590.57,36592.74
+2025-05,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",879.66,19907.48
 2025-05,High Transacting Categories,5816,Digital Goods: Games,420.82,10634.88
-2025-05,High Transacting Categories,5993,Cigar Shops And Stands,290.88,1888.90
+2025-05,High Transacting Categories,5993,Cigar shops and stands,290.88,1888.90
 2025-05,High Transacting Categories,5462,Bakeries,257.12,3865.32
-2025-05,High Transacting Categories,5912,Drug Stores And Pharmacies,251.91,10306.01
-2025-05,High Transacting Categories,4900,"Utilities Electric, Gas, Water And Sanitary",176.13,21702.00
+2025-05,High Transacting Categories,5912,Drug stores and pharmacies,251.91,10306.01
+2025-05,High Transacting Categories,4900,"Utilities electric, gas, water and sanitary",176.13,21702.00
 2025-05,Medium Transacting Categories,5451,Dairies,172.62,4452.53
-2025-05,Medium Transacting Categories,7322,Debt Collection Agencies,145.47,90133.03
-2025-05,Medium Transacting Categories,5921,"Package Shops Beer, Wine And Liquor",141.16,6035.54
-2025-05,Medium Transacting Categories,5441,"Candy, Nut And Confectionery Shops",104.43,1925.94
-2025-05,Medium Transacting Categories,5422,Freezer And Locker Meat Provisioners,100.89,3360.59
-2025-05,Medium Transacting Categories,9399,Government Services Not Elsewhere Classified,98.24,8821.95
+2025-05,Medium Transacting Categories,7322,Debt collection agencies,145.47,90133.03
+2025-05,Medium Transacting Categories,5921,"Package shops beer, wine and liquor",141.16,6035.54
+2025-05,Medium Transacting Categories,5441,"Candy, nut and confectionery shops",104.43,1925.94
+2025-05,Medium Transacting Categories,5422,Freezer and locker meat provisioners,100.89,3360.59
+2025-05,Medium Transacting Categories,9399,Government services not elsewhere classified,98.24,8821.95
 2025-05,Medium Transacting Categories,5262,Online Marketplaces,90.97,6342.46
-2025-05,Medium Transacting Categories,5813,"Drinking Places (Alcoholic Beverages) Bars, Taverns, Night-Clubs, Cocktail Lounges And Discothques",86.39,3409.77
-2025-05,Medium Transacting Categories,5691,Mens And Womens Clothing Shops,82.55,11092.78
-2025-05,Medium Transacting Categories,5412,Purchase Of Digital Gold,79.43,983.24
-2025-05,All Other Categories,5732,Electronics Shops,78.81,11012.13
-2025-05,All Other Categories,7230,Beauty And Barber Shops,74.89,2202.25
-2025-05,All Other Categories,7622,Electronics Repair Shops,74.82,2313.50
-2025-05,All Other Categories,4112,Passenger Railways,71.39,3731.24
-2025-05,All Other Categories,5137,"Mens, Womens And Childrens Uniforms And Commercial Clothing",71.34,7176.69
-2025-05,All Other Categories,5311,Department Stores,67.96,4525.50
-2025-05,All Other Categories,4121,Taxi-Cabs And Limousines,64.09,1226.37
-2025-05,All Other Categories,5331,Variety Stores,61.00,3562.05
-2025-05,All Other Categories,5651,Family Clothing Shops,54.93,4900.77
+2025-05,Medium Transacting Categories,5813,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",86.39,3409.77
+2025-05,Medium Transacting Categories,5691,Mens and womens clothing shops,82.55,11092.78
+2025-05,Medium Transacting Categories,5412,Purchase of digital gold,79.43,983.24
+2025-05,All Other Categories,5732,Electronics shops,78.81,11012.13
+2025-05,All Other Categories,7230,Beauty and barber shops,74.89,2202.25
+2025-05,All Other Categories,7622,Electronics repair shops,74.82,2313.50
+2025-05,All Other Categories,4112,Passenger railways,71.39,3731.24
+2025-05,All Other Categories,5137,"Mens, womens and childrens uniforms and commercial clothing",71.34,7176.69
+2025-05,All Other Categories,5311,Department stores,67.96,4525.50
+2025-05,All Other Categories,4121,Taxi-cabs and limousines,64.09,1226.37
+2025-05,All Other Categories,5331,Variety stores,61.00,3562.05
+2025-05,All Other Categories,5651,Family clothing shops,54.93,4900.77
 2025-05,All Other Categories,Others,Others,2144.87,317148.14
 2025-05,All Other Categories,,Total,11853.66,696624.99
-2025-06,High Transacting Categories,5814,Fast Food Restaurants,1144.14,13511.21
-2025-06,High Transacting Categories,5812,Eating Places And Restaurants,1102.10,18217.20
-2025-06,High Transacting Categories,5993,Cigar Shops And Stands,294.96,1830.37
-2025-06,High Transacting Categories,5411,Groceries And Supermarkets,2848.11,63307.98
-2025-06,High Transacting Categories,4814,"Telecommunication Services, Including Local And Long Distance Calls, Credit Card Calls,Callsthrough Use Of Magnetic Stripe Reading Telephones And Faxes",843.97,19946.50
-2025-06,High Transacting Categories,5541,Service Stations (With Or Without Ancillary Services),591.24,35909.85
+2025-06,High Transacting Categories,5814,Fast food restaurants,1144.14,13511.21
+2025-06,High Transacting Categories,5812,Eating places and restaurants,1102.10,18217.20
+2025-06,High Transacting Categories,5993,Cigar shops and stands,294.96,1830.37
+2025-06,High Transacting Categories,5411,Groceries and supermarkets,2848.11,63307.98
+2025-06,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",843.97,19946.50
+2025-06,High Transacting Categories,5541,Service stations (with or without ancillary services),591.24,35909.85
 2025-06,High Transacting Categories,5816,Digital Goods: Games,332.94,9749.96
 2025-06,High Transacting Categories,5462,Bakeries,260.34,3882.89
-2025-06,High Transacting Categories,5912,Drug Stores And Pharmacies,255.66,10355.33
-2025-06,High Transacting Categories,4900,"Utilities Electric, Gas, Water And Sanitary",171.01,22670.85
+2025-06,High Transacting Categories,5912,Drug stores and pharmacies,255.66,10355.33
+2025-06,High Transacting Categories,4900,"Utilities electric, gas, water and sanitary",171.01,22670.85
 2025-06,Medium Transacting Categories,5451,Dairies,169.18,4214.89
-2025-06,Medium Transacting Categories,5921,"Package Shops Beer, Wine And Liquor",147.16,6087.56
-2025-06,Medium Transacting Categories,7322,Debt Collection Agencies,146.45,86698.33
-2025-06,Medium Transacting Categories,5441,"Candy, Nut And Confectionery Shops",103.30,1862.47
-2025-06,Medium Transacting Categories,5422,Freezer And Locker Meat Provisioners,101.02,3330.13
+2025-06,Medium Transacting Categories,5921,"Package shops beer, wine and liquor",147.16,6087.56
+2025-06,Medium Transacting Categories,7322,Debt collection agencies,146.45,86698.33
+2025-06,Medium Transacting Categories,5441,"Candy, nut and confectionery shops",103.30,1862.47
+2025-06,Medium Transacting Categories,5422,Freezer and locker meat provisioners,101.02,3330.13
 2025-06,Medium Transacting Categories,5262,Online Marketplaces,93.89,6558.75
-2025-06,Medium Transacting Categories,5813,"Drinking Places (Alcoholic Beverages) Bars, Taverns, Night-Clubs, Cocktail Lounges And Discothques",86.82,3378.32
-2025-06,Medium Transacting Categories,5412,Purchase Of Digital Gold,85.46,948.05
-2025-06,Medium Transacting Categories,5691,Mens And Womens Clothing Shops,84.31,10383.52
-2025-06,All Other Categories,5732,Electronics Shops,78.51,10436.88
-2025-06,All Other Categories,7230,Beauty And Barber Shops,74.50,2061.71
-2025-06,Medium Transacting Categories,9399,Government Services Not Elsewhere Classified,102.81,9204.87
-2025-06,All Other Categories,7622,Electronics Repair Shops,73.64,2188.37
-2025-06,All Other Categories,4112,Passenger Railways,73.27,3832.89
-2025-06,All Other Categories,5137,"Mens, Womens And Childrens Uniforms And Commercial Clothing",67.06,6192.06
-2025-06,All Other Categories,4121,Taxi-Cabs And Limousines,64.53,1202.33
-2025-06,All Other Categories,5311,Department Stores,64.10,4084.54
-2025-06,All Other Categories,5331,Variety Stores,59.18,3216.41
-2025-06,All Other Categories,6211,Securities Brokers And Dealers,56.31,43986.51
+2025-06,Medium Transacting Categories,5813,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",86.82,3378.32
+2025-06,Medium Transacting Categories,5412,Purchase of digital gold,85.46,948.05
+2025-06,Medium Transacting Categories,5691,Mens and womens clothing shops,84.31,10383.52
+2025-06,All Other Categories,5732,Electronics shops,78.51,10436.88
+2025-06,All Other Categories,7230,Beauty and barber shops,74.50,2061.71
+2025-06,Medium Transacting Categories,9399,Government services not elsewhere classified,102.81,9204.87
+2025-06,All Other Categories,7622,Electronics repair shops,73.64,2188.37
+2025-06,All Other Categories,4112,Passenger railways,73.27,3832.89
+2025-06,All Other Categories,5137,"Mens, womens and childrens uniforms and commercial clothing",67.06,6192.06
+2025-06,All Other Categories,4121,Taxi-cabs and limousines,64.53,1202.33
+2025-06,All Other Categories,5311,Department stores,64.10,4084.54
+2025-06,All Other Categories,5331,Variety stores,59.18,3216.41
+2025-06,All Other Categories,6211,Securities brokers and dealers,56.31,43986.51
 2025-06,All Other Categories,Others,Others,2133.41,273621.49
 2025-06,All Other Categories,,Total,11709.38,682872.22
-2025-07,High Transacting Categories,5814,Fast Food Restaurants,1221.46,13794.22
-2025-07,High Transacting Categories,5812,Eating Places And Restaurants,1153.40,18212.77
-2025-07,High Transacting Categories,5541,Service Stations (With Or Without Ancillary Services),612.49,35188.88
-2025-07,High Transacting Categories,5411,Groceries And Supermarkets,3032.59,64881.98
-2025-07,High Transacting Categories,4814,"Telecommunication Services, Including Local And Long Distance Calls, Credit Card Calls,Callsthrough Use Of Magnetic Stripe Reading Telephones And Faxes",871.88,21628.80
+2025-07,High Transacting Categories,5814,Fast food restaurants,1221.46,13794.22
+2025-07,High Transacting Categories,5812,Eating places and restaurants,1153.40,18212.77
+2025-07,High Transacting Categories,5541,Service stations (with or without ancillary services),612.49,35188.88
+2025-07,High Transacting Categories,5411,Groceries and supermarkets,3032.59,64881.98
+2025-07,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",871.88,21628.80
 2025-07,High Transacting Categories,5816,Digital Goods: Games,351.24,10076.56
-2025-07,High Transacting Categories,5993,Cigar Shops And Stands,321.84,1900.46
-2025-07,High Transacting Categories,5912,Drug Stores And Pharmacies,297.41,11824.93
+2025-07,High Transacting Categories,5993,Cigar shops and stands,321.84,1900.46
+2025-07,High Transacting Categories,5912,Drug stores and pharmacies,297.41,11824.93
 2025-07,High Transacting Categories,5462,Bakeries,261.93,3778.91
 2025-07,High Transacting Categories,5451,Dairies,178.32,4372.84
-2025-07,Medium Transacting Categories,4900,"Utilities Electric, Gas, Water And Sanitary",174.72,23497.63
-2025-07,Medium Transacting Categories,7322,Debt Collection Agencies,161.36,93857.47
-2025-07,Medium Transacting Categories,5921,"Package Shops Beer, Wine And Liquor",145.64,5920.43
+2025-07,Medium Transacting Categories,4900,"Utilities electric, gas, water and sanitary",174.72,23497.63
+2025-07,Medium Transacting Categories,7322,Debt collection agencies,161.36,93857.47
+2025-07,Medium Transacting Categories,5921,"Package shops beer, wine and liquor",145.64,5920.43
 2025-07,Medium Transacting Categories,5262,Online Marketplaces,122.01,8053.72
-2025-07,Medium Transacting Categories,9399,Government Services Not Elsewhere Classified,109.96,11298.32
-2025-07,Medium Transacting Categories,5441,"Candy, Nut And Confectionery Shops",107.37,1945.81
-2025-07,Medium Transacting Categories,5422,Freezer And Locker Meat Provisioners,98.64,3140.46
-2025-07,Medium Transacting Categories,5412,Purchase Of Digital Gold,95.72,1020.24
-2025-07,Medium Transacting Categories,5691,Mens And Womens Clothing Shops,92.54,10874.31
-2025-07,Medium Transacting Categories,5732,Electronics Shops,92.13,10067.66
-2025-07,All Other Categories,5813,"Drinking Places (Alcoholic Beverages) Bars, Taverns, Night-Clubs, Cocktail Lounges And Discothques",86.44,3314.04
-2025-07,All Other Categories,7622,Electronics Repair Shops,77.30,2202.87
-2025-07,All Other Categories,4112,Passenger Railways,73.85,3657.91
-2025-07,All Other Categories,7230,Beauty And Barber Shops,73.66,2061.03
-2025-07,All Other Categories,4121,Taxi-Cabs And Limousines,67.65,1186.07
-2025-07,All Other Categories,5311,Department Stores,65.88,4095.40
-2025-07,All Other Categories,6211,Securities Brokers And Dealers,65.71,61080.49
-2025-07,All Other Categories,5137,"Mens, Womens And Childrens Uniforms And Commercial Clothing",65.64,5968.52
-2025-07,All Other Categories,5331,Variety Stores,60.23,3146.05
+2025-07,Medium Transacting Categories,9399,Government services not elsewhere classified,109.96,11298.32
+2025-07,Medium Transacting Categories,5441,"Candy, nut and confectionery shops",107.37,1945.81
+2025-07,Medium Transacting Categories,5422,Freezer and locker meat provisioners,98.64,3140.46
+2025-07,Medium Transacting Categories,5412,Purchase of digital gold,95.72,1020.24
+2025-07,Medium Transacting Categories,5691,Mens and womens clothing shops,92.54,10874.31
+2025-07,Medium Transacting Categories,5732,Electronics shops,92.13,10067.66
+2025-07,All Other Categories,5813,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",86.44,3314.04
+2025-07,All Other Categories,7622,Electronics repair shops,77.30,2202.87
+2025-07,All Other Categories,4112,Passenger railways,73.85,3657.91
+2025-07,All Other Categories,7230,Beauty and barber shops,73.66,2061.03
+2025-07,All Other Categories,4121,Taxi-cabs and limousines,67.65,1186.07
+2025-07,All Other Categories,5311,Department stores,65.88,4095.40
+2025-07,All Other Categories,6211,Securities brokers and dealers,65.71,61080.49
+2025-07,All Other Categories,5137,"Mens, womens and childrens uniforms and commercial clothing",65.64,5968.52
+2025-07,All Other Categories,5331,Variety stores,60.23,3146.05
 2025-07,All Other Categories,Others,Others,2249.10,291963.58
 2025-07,All Other Categories,,Total,12388.11,734012.36
-2025-08,High Transacting Categories,5411,Groceries And Supermarkets,3129.40,68115.89
-2025-08,High Transacting Categories,4814,"Telecommunication Services, Including Local And Long Distance Calls, Credit Card Calls,Callsthrough Use Of Magnetic Stripe Reading Telephones And Faxes",865.65,21218.15
-2025-08,High Transacting Categories,5814,Fast Food Restaurants,1263.07,14542.00
-2025-08,High Transacting Categories,5812,Eating Places And Restaurants,1182.83,19432.25
-2025-08,High Transacting Categories,5541,Service Stations (With Or Without Ancillary Services),626.95,34546.82
-2025-08,High Transacting Categories,5993,Cigar Shops And Stands,330.07,1946.50
-2025-08,High Transacting Categories,5912,Drug Stores And Pharmacies,322.46,12580.60
+2025-08,High Transacting Categories,5411,Groceries and supermarkets,3129.40,68115.89
+2025-08,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",865.65,21218.15
+2025-08,High Transacting Categories,5814,Fast food restaurants,1263.07,14542.00
+2025-08,High Transacting Categories,5812,Eating places and restaurants,1182.83,19432.25
+2025-08,High Transacting Categories,5541,Service stations (with or without ancillary services),626.95,34546.82
+2025-08,High Transacting Categories,5993,Cigar shops and stands,330.07,1946.50
+2025-08,High Transacting Categories,5912,Drug stores and pharmacies,322.46,12580.60
 2025-08,High Transacting Categories,5462,Bakeries,271.22,4092.27
 2025-08,High Transacting Categories,5816,Digital Goods: Games,270.7,7441.14
 2025-08,High Transacting Categories,5451,Dairies,179.1,4532.91
-2025-08,Medium Transacting Categories,4900,"Utilities Electric, Gas, Water And Sanitary",170.91,22368.15
-2025-08,Medium Transacting Categories,7322,Debt Collection Agencies,151.49,77007.05
-2025-08,Medium Transacting Categories,5921,"Package Shops Beer, Wine And Liquor",149.2,6116.17
+2025-08,Medium Transacting Categories,4900,"Utilities electric, gas, water and sanitary",170.91,22368.15
+2025-08,Medium Transacting Categories,7322,Debt collection agencies,151.49,77007.05
+2025-08,Medium Transacting Categories,5921,"Package shops beer, wine and liquor",149.2,6116.17
 2025-08,Medium Transacting Categories,5262,Online Marketplaces,122.6,7821.54
-2025-08,Medium Transacting Categories,5441,"Candy, Nut And Confectionery Shops",115.11,2227.20
-2025-08,Medium Transacting Categories,9399,Government Services Not Elsewhere Classified,107.75,10589.67
-2025-08,Medium Transacting Categories,5422,Freezer And Locker Meat Provisioners,102.15,3207.17
-2025-08,Medium Transacting Categories,5691,Mens And Womens Clothing Shops,101.85,11811.01
-2025-08,Medium Transacting Categories,5412,Purchase Of Digital Gold,99.77,1183.73
-2025-08,Medium Transacting Categories,5732,Electronics Shops,93.34,10208.97
-2025-08,All Other Categories,5813,"Drinking Places (Alcoholic Beverages) Bars, Taverns, Night-Clubs, Cocktail Lounges And Discothques",88.17,3413.72
-2025-08,All Other Categories,7230,Beauty And Barber Shops,81.72,2316.82
-2025-08,All Other Categories,4112,Passenger Railways,80.93,4142.51
-2025-08,All Other Categories,5137,"Mens, Womens And Childrens Uniforms And Commercial Clothing",75.87,7087.98
-2025-08,All Other Categories,5311,Department Stores,69.99,4143.22
-2025-08,All Other Categories,4121,Taxi-Cabs And Limousines,69.96,1204.41
-2025-08,All Other Categories,5331,Variety Stores,67.18,3392.94
-2025-08,All Other Categories,6211,Securities Brokers And Dealers,57.81,45687.06
-2025-08,All Other Categories,7622,Electronics Repair Shops,78.02,2202.89
+2025-08,Medium Transacting Categories,5441,"Candy, nut and confectionery shops",115.11,2227.20
+2025-08,Medium Transacting Categories,9399,Government services not elsewhere classified,107.75,10589.67
+2025-08,Medium Transacting Categories,5422,Freezer and locker meat provisioners,102.15,3207.17
+2025-08,Medium Transacting Categories,5691,Mens and womens clothing shops,101.85,11811.01
+2025-08,Medium Transacting Categories,5412,Purchase of digital gold,99.77,1183.73
+2025-08,Medium Transacting Categories,5732,Electronics shops,93.34,10208.97
+2025-08,All Other Categories,5813,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",88.17,3413.72
+2025-08,All Other Categories,7230,Beauty and barber shops,81.72,2316.82
+2025-08,All Other Categories,4112,Passenger railways,80.93,4142.51
+2025-08,All Other Categories,5137,"Mens, womens and childrens uniforms and commercial clothing",75.87,7087.98
+2025-08,All Other Categories,5311,Department stores,69.99,4143.22
+2025-08,All Other Categories,4121,Taxi-cabs and limousines,69.96,1204.41
+2025-08,All Other Categories,5331,Variety stores,67.18,3392.94
+2025-08,All Other Categories,6211,Securities brokers and dealers,57.81,45687.06
+2025-08,All Other Categories,7622,Electronics repair shops,78.02,2202.89
 2025-08,All Other Categories,Others,Others,2379.89,309216.68
 2025-08,All Other Categories,,Total,12705.16,723797.42
 2025-09,High Transacting Categories,5411,Groceries and supermarkets,3126.25,66408.93
@@ -1487,7 +1487,7 @@ period,type,mcc,description,volume_in_mn,value_in_cr
 2025-12,All Other Categories,5331,Variety stores,68.82,3557.70
 2025-12,All Other Categories,Others,Others,2481.18,372630.03
 2025-12,All Other Categories,,Total,13482.38,807572.99
-2026-01,High Transacting Categories,5411,"Grocery Stores, Supermarkets",3419.81,76833.09
+2026-01,High Transacting Categories,5411,Groceries and supermarkets,3419.81,76833.09
 2026-01,High Transacting Categories,5814,Fast food restaurants,1502.57,17483.76
 2026-01,High Transacting Categories,5812,Eating places and restaurants,1258.98,21184.95
 2026-01,High Transacting Categories,4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",878.66,22840.64
