@@ -73,10 +73,7 @@
       "total_volume_mn",
       "total_value_cr",
       "onus_transactions_volume_mn",
-      "onus_transactions_value_cr",
-      "upi_application_name",
-      "upi_volume_mn",
-      "upi_value_cr"
+      "onus_transactions_value_cr"
     ],
     "labels": {
       "application_name": "Application Name",
@@ -199,7 +196,7 @@
   },
   "upi_statewise": {
     "title": "State and district statistics",
-    "description": "Volume and value by state (from January 2024) and by district (from March 2026).",
+    "description": "Volume and value by state (from April 2023) and by district (from March 2026).",
     "file": "data/upi/upi_statewise.csv",
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "statewise-statistic",
@@ -287,6 +284,166 @@
       "bd_percent": "BD%",
       "td_percent": "TD%",
       "deemed_approved_percent": "Deemed Approved %"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_banks_volume_value": {
+    "title": "Top 50 members by volume and value",
+    "description": "Volume and value for the top 50 UPI member banks.",
+    "file": "data/upi/upi_banks_volume_value.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "top-50-mem-vol-val",
+    "npci_type": null,
+    "rows": 3030,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "bank_name",
+      "volume_mn",
+      "value_cr",
+      "is_total"
+    ],
+    "labels": {
+      "bank_name": "Bank Name",
+      "volume_mn": "Volume (Mn)",
+      "value_cr": "Value (Cr)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_chargeback": {
+    "title": "Chargebacks by beneficiary bank",
+    "description": "Transactions, chargebacks received, re-presented and accepted, per beneficiary bank.",
+    "file": "data/upi/upi_chargeback.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "chargeback",
+    "npci_type": null,
+    "rows": 23445,
+    "first_period": "2022-01",
+    "last_period": "2026-10",
+    "columns": [
+      "period",
+      "code",
+      "beneficiary_bank",
+      "total_txns_during_the_month",
+      "cb_ratio",
+      "chargebacks_received_during_the_month",
+      "representment_raised_during_the_month",
+      "chargebacks_accepted_during_the_month"
+    ],
+    "labels": {
+      "code": "Code",
+      "beneficiary_bank": "Beneficiary Bank",
+      "total_txns_during_the_month": "Total txns during the month",
+      "cb_ratio": "CB Ratio",
+      "chargebacks_received_during_the_month": "Chargeback Received during the month",
+      "representment_raised_during_the_month": "Re-presentment Raised during the month",
+      "chargebacks_accepted_during_the_month": "Chargeback Accepted during the month"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_credit_line_apps": {
+    "title": "Credit lines on UPI, by app",
+    "description": "Credit-line-on-UPI transactions per app (from 2025).",
+    "file": "data/upi/upi_credit_line_apps.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "credit-line",
+    "npci_type": "app-wise",
+    "rows": 18,
+    "first_period": "2026-09",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_application",
+      "contribution_value_percent"
+    ],
+    "labels": {
+      "upi_application": "UPI App Name",
+      "contribution_value_percent": "% Contribution (Value)*"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_credit_line_issuers": {
+    "title": "Credit lines on UPI, by issuer",
+    "description": "Credit-line-on-UPI transactions per issuing bank (from 2025).",
+    "file": "data/upi/upi_credit_line_issuers.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "credit-line",
+    "npci_type": "issuer-wise",
+    "rows": 18,
+    "first_period": "2026-09",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "issuer_bank",
+      "contribution_value_percent"
+    ],
+    "labels": {
+      "issuer_bank": "Issuer Name",
+      "contribution_value_percent": "% Contribution (Value)*"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_circle_apps": {
+    "title": "UPI Circle, by app",
+    "description": "UPI Circle (delegated payments) transactions per app (from 2025).",
+    "file": "data/upi/upi_circle_apps.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "circle",
+    "npci_type": "app-wise",
+    "rows": 15,
+    "first_period": "2026-09",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_application",
+      "contribution_volume_percent"
+    ],
+    "labels": {
+      "upi_application": "UPI Application",
+      "contribution_volume_percent": "% Contribution (Volume)*"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_bioauth_apps": {
+    "title": "Biometric authentication, by app",
+    "description": "Biometric-authenticated UPI transactions per app (from 2025).",
+    "file": "data/upi/upi_bioauth_apps.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "bioauth",
+    "npci_type": "app-wise",
+    "rows": 50,
+    "first_period": "2026-09",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_application",
+      "contribution_volume_percent"
+    ],
+    "labels": {
+      "upi_application": "UPI Application",
+      "contribution_volume_percent": "% Contribution (Volume)*"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_lite_apps": {
+    "title": "UPI Lite, by app",
+    "description": "UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app (from 2025).",
+    "file": "data/upi/upi_lite_apps.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "lite",
+    "npci_type": "app-wise",
+    "rows": 33,
+    "first_period": "2026-09",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_application",
+      "contribution_volume_percent"
+    ],
+    "labels": {
+      "upi_application": "UPI App Name",
+      "contribution_volume_percent": "% Contribution (Volume)*"
     },
     "updated": "2026-12-16"
   }

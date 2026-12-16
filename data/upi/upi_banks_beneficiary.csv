@@ -2799,42 +2799,42 @@ period,upi_beneficiary_banks,total_volume_in_mn,approved_percent,bd_percent,td_p
 2026-08,Maharashtra Gramin Bank,19.294174,98.71,0.24,1.05,0.58,80.29
 2026-08,Jana Small Finance Bank Ltd,19.250069,99.48,0.27,0.25,0.06,0.0
 2026-08,Dakshin Bihar Gramin Bank (Erstwhile Madhya Bihar Gramin Bank),18.788031,98.22,0.38,1.4,0.24,85.89
-2026-09,Yes Bank Ltd.,9796.526457,99.99,0.0,0.0,0.0,81.25
-2026-09,State Bank of India,2399.551338,99.53,0.22,0.24,0.11,91.9
-2026-09,Axis Bank Ltd.,2398.436899,99.87,0.13,0.0,0.01,96.72
-2026-09,HDFC Bank Ltd.,1235.519619,99.74,0.26,0.01,0.0,75.7
+2026-09,Yes Bank Ltd.,9796.526457,99.99,0.00,0.00,0.00,81.25
+2026-09,State Bank of India,2399.551338,99.53,0.22,0.24,0.11,91.90
+2026-09,Axis Bank Ltd.,2398.436899,99.87,0.13,0.00,0.01,96.72
+2026-09,HDFC Bank Ltd.,1235.519619,99.74,0.26,0.01,0.00,75.70
 2026-09,Bank of Baroda,638.238209,99.57,0.38,0.05,0.02,85.22
-2026-09,Punjab National Bank,621.592483,99.59,0.4,0.01,0.04,91.08
-2026-09,Airtel Payments Bank Limited,590.913139,96.06,3.9,0.04,0.02,46.24
-2026-09,Union Bank of India,571.130111,99.53,0.17,0.3,0.11,52.17
+2026-09,Punjab National Bank,621.592483,99.59,0.40,0.01,0.04,91.08
+2026-09,Airtel Payments Bank Limited,590.913139,96.06,3.90,0.04,0.02,46.24
+2026-09,Union Bank of India,571.130111,99.53,0.17,0.30,0.11,52.17
 2026-09,Canara Bank,552.929111,99.49,0.26,0.25,0.04,86.29
 2026-09,Kotak Mahindra Bank,486.932423,98.92,0.75,0.33,0.05,88.82
 2026-09,ICICI Bank Ltd.,437.333504,98.95,0.47,0.58,0.07,97.27
 2026-09,India Post Payments Bank Limited,412.900704,98.95,0.86,0.18,0.04,94.45
-2026-09,Indian Bank,345.199589,99.7,0.23,0.06,0.01,96.46
-2026-09,Unity Small Finance Bank Limited,342.792438,99.99,0.0,0.01,0.0,9.31
+2026-09,Indian Bank,345.199589,99.70,0.23,0.06,0.01,96.46
+2026-09,Unity Small Finance Bank Limited,342.792438,99.99,0.00,0.01,0.00,9.31
 2026-09,Federal Bank Ltd.,329.317517,99.74,0.24,0.02,0.01,0.63
-2026-09,Bank of India,316.123371,98.7,1.02,0.27,0.04,61.23
-2026-09,Indusind Bank Ltd.,201.296492,99.18,0.7,0.11,0.06,58.66
+2026-09,Bank of India,316.123371,98.70,1.02,0.27,0.04,61.23
+2026-09,Indusind Bank Ltd.,201.296492,99.18,0.70,0.11,0.06,58.66
 2026-09,Central Bank of India,196.50201,98.79,0.84,0.37,0.23,29.66
 2026-09,Indian Overseas Bank,192.936866,99.57,0.37,0.06,0.09,69.71
 2026-09,UCO Bank,150.289552,99.68,0.27,0.05,0.01,95.82
-2026-09,NSDL Payments Bank Limited,128.034398,96.6,2.95,0.45,0.11,95.68
-2026-09,Tri O Tech Solutions Private Limited,99.1301,98.54,1.45,0.01,0.0,69.36
-2026-09,Bank of Maharashtra,94.197504,99.46,0.51,0.02,0.0,81.24
+2026-09,NSDL Payments Bank Limited,128.034398,96.60,2.95,0.45,0.11,95.68
+2026-09,Tri O Tech Solutions Private Limited,99.1301,98.54,1.45,0.01,0.00,69.36
+2026-09,Bank of Maharashtra,94.197504,99.46,0.51,0.02,0.00,81.24
 2026-09,IDBI Bank Ltd.,87.851125,98.02,0.62,1.35,0.07,65.24
 2026-09,Fino Payments Bank Ltd.,86.476504,93.28,6.46,0.26,0.05,53.92
-2026-09,One Mobikwik Systems Limited,73.052005,99.83,0.01,0.16,0.02,0.0
+2026-09,One Mobikwik Systems Limited,73.052005,99.83,0.01,0.16,0.02,0.00
 2026-09,The Jammu & Kashmir Bank Limited,72.092831,99.15,0.78,0.07,0.06,48.96
-2026-09,Jio Payments Bank Ltd,71.705113,97.61,2.29,0.1,0.04,70.68
+2026-09,Jio Payments Bank Ltd,71.705113,97.61,2.29,0.10,0.04,70.68
 2026-09,Karnataka Bank Ltd.,67.622504,99.42,0.41,0.17,0.01,80.59
-2026-09,Bandhan Bank Limited,64.168239,99.4,0.38,0.21,0.04,53.55
+2026-09,Bandhan Bank Limited,64.168239,99.40,0.38,0.21,0.04,53.55
 2026-09,IDFC Bank Ltd.,59.039857,98.69,1.22,0.08,0.01,78.86
-2026-09,Baroda U.P. Bank,57.435617,98.36,0.37,1.27,0.33,50.4
-2026-09,slice small Finance Bank Limited,57.274835,95.06,4.79,0.16,0.03,97.1
+2026-09,Baroda U.P. Bank,57.435617,98.36,0.37,1.27,0.33,50.40
+2026-09,slice small Finance Bank Limited,57.274835,95.06,4.79,0.16,0.03,97.10
 2026-09,The South Indian Bank Limited,55.81489,99.82,0.16,0.03,0.01,41.69
-2026-09,RBL Bank Ltd.,54.507873,99.8,0.14,0.06,0.01,70.18
-2026-09,Karur Vysya Bank,50.083428,99.54,0.2,0.26,0.05,92.34
+2026-09,RBL Bank Ltd.,54.507873,99.80,0.14,0.06,0.01,70.18
+2026-09,Karur Vysya Bank,50.083428,99.54,0.20,0.26,0.05,92.34
 2026-09,AU Small Finance Bank,44.584832,99.27,0.62,0.11,0.03,3.96
 2026-09,Tamilnad Mercantile Bank Limited,44.268392,99.15,0.73,0.12,0.01,90.45
 2026-09,Kerala Gramin Bank,39.446388,99.35,0.12,0.53,0.08,96.25
@@ -2842,26 +2842,26 @@ period,upi_beneficiary_banks,total_volume_in_mn,approved_percent,bd_percent,td_p
 2026-09,Punjab And Sind Bank,31.661744,97.79,0.66,1.54,0.18,69.99
 2026-09,Rajasthan Marudhara Gramin Bank,31.359604,98.72,0.93,0.35,0.08,3.73
 2026-09,Ujjivan Small Finance Bank Limited,30.998707,99.62,0.26,0.12,0.08,57.95
-2026-09,Karnataka Gramin Bank,30.410276,99.04,0.46,0.5,0.07,89.91
+2026-09,Karnataka Gramin Bank,30.410276,99.04,0.46,0.50,0.07,89.91
 2026-09,Chaitanya Godavari Grameena Bank,27.163153,98.91,0.58,0.52,0.13,75.79
-2026-09,Telangana Grameena Bank,23.36423,99.54,0.3,0.16,0.09,64.47
+2026-09,Telangana Grameena Bank,23.36423,99.54,0.30,0.16,0.09,64.47
 2026-09,Citibank Corporate,22.836196,99.14,0.83,0.03,0.03,66.97
 2026-09,Dakshin Bihar Gramin Bank (Erstwhile Madhya Bihar Gramin Bank),20.427516,99.09,0.33,0.58,0.17,29.53
 2026-09,Maharashtra Gramin Bank,19.373243,99.06,0.08,0.87,0.51,60.06
-2026-09,ESAF Small Finance Bank Ltd,18.298188,98.54,0.14,1.33,0.61,0.0
-2026-10,Yes Bank Ltd.,10305.484703,99.99,0.0,0.0,0.0,62.68
+2026-09,ESAF Small Finance Bank Ltd,18.298188,98.54,0.14,1.33,0.61,0.00
+2026-10,Yes Bank Ltd.,10305.484703,99.99,0.00,0.00,0.00,62.68
 2026-10,State Bank of India,2551.9492,98.88,0.23,0.89,0.21,44.73
 2026-10,Axis Bank Ltd.,2513.744902,99.84,0.13,0.02,0.01,87.39
-2026-10,HDFC Bank Ltd.,1338.002872,99.75,0.25,0.0,0.0,85.94
+2026-10,HDFC Bank Ltd.,1338.002872,99.75,0.25,0.00,0.00,85.94
 2026-10,Bank of Baroda,678.339055,99.32,0.39,0.29,0.05,71.29
-2026-10,Punjab National Bank,660.743929,99.5,0.36,0.15,0.04,80.69
+2026-10,Punjab National Bank,660.743929,99.50,0.36,0.15,0.04,80.69
 2026-10,Union Bank of India,606.307037,99.58,0.13,0.29,0.11,92.75
-2026-10,Canara Bank,585.29229,99.66,0.2,0.13,0.02,80.17
+2026-10,Canara Bank,585.29229,99.66,0.20,0.13,0.02,80.17
 2026-10,Airtel Payments Bank Limited,575.497215,95.55,4.43,0.02,0.01,50.61
-2026-10,Kotak Mahindra Bank,505.366109,99.22,0.78,0.0,0.01,75.33
-2026-10,ICICI Bank Ltd.,495.491494,99.46,0.52,0.02,0.0,97.95
+2026-10,Kotak Mahindra Bank,505.366109,99.22,0.78,0.00,0.01,75.33
+2026-10,ICICI Bank Ltd.,495.491494,99.46,0.52,0.02,0.00,97.95
 2026-10,India Post Payments Bank Limited,434.632431,97.63,1.29,1.08,0.23,90.73
-2026-10,Unity Small Finance Bank Limited,415.025809,99.93,0.0,0.07,0.0,19.02
+2026-10,Unity Small Finance Bank Limited,415.025809,99.93,0.00,0.07,0.00,19.02
 2026-10,Indian Bank,366.462176,99.61,0.21,0.19,0.07,97.75
 2026-10,Bank of India,337.477266,98.51,1.21,0.29,0.15,11.94
 2026-10,Federal Bank Ltd.,328.219483,99.76,0.23,0.01,0.01,5.31
@@ -2869,12 +2869,12 @@ period,upi_beneficiary_banks,total_volume_in_mn,approved_percent,bd_percent,td_p
 2026-10,Central Bank of India,212.972359,99.12,0.64,0.24,0.17,67.97
 2026-10,Indian Overseas Bank,205.280797,99.48,0.48,0.04,0.01,96.74
 2026-10,NSDL Payments Bank Limited,164.096632,97.52,2.36,0.13,0.03,97.03
-2026-10,UCO Bank,158.909718,99.65,0.25,0.1,0.01,88.72
-2026-10,Tri O Tech Solutions Private Limited,110.083524,97.88,2.11,0.02,0.0,84.94
-2026-10,Bank Of Maharashtra,101.294225,99.36,0.6,0.05,0.0,70.17
+2026-10,UCO Bank,158.909718,99.65,0.25,0.10,0.01,88.72
+2026-10,Tri O Tech Solutions Private Limited,110.083524,97.88,2.11,0.02,0.00,84.94
+2026-10,Bank Of Maharashtra,101.294225,99.36,0.60,0.05,0.00,70.17
 2026-10,IDBI Bank Ltd.,93.536918,98.44,0.52,1.04,0.04,48.26
-2026-10,Fino Payments Bank Ltd.,90.195494,95.35,4.55,0.1,0.02,65.68
-2026-10,One Mobikwik Systems Limited,78.219502,99.76,0.01,0.23,0.04,0.0
+2026-10,Fino Payments Bank Ltd.,90.195494,95.35,4.55,0.10,0.02,65.68
+2026-10,One Mobikwik Systems Limited,78.219502,99.76,0.01,0.23,0.04,0.00
 2026-10,Jio Payments Bank Ltd,77.867124,97.47,2.34,0.18,0.06,50.64
 2026-10,The Jammu & Kashmir Bank Limited,73.770378,99.15,0.77,0.08,0.08,22.55
 2026-10,Karnataka Bank Ltd.,70.269131,99.59,0.26,0.15,0.02,70.67
@@ -2888,64 +2888,64 @@ period,upi_beneficiary_banks,total_volume_in_mn,approved_percent,bd_percent,td_p
 2026-10,AU Small Finance Bank,47.451186,99.37,0.57,0.05,0.01,13.36
 2026-10,Tamilnad Mercantile Bank Limited,46.371389,98.81,0.82,0.37,0.02,22.05
 2026-10,Kerala Gramin Bank,42.196237,99.53,0.11,0.35,0.19,96.48
-2026-10,City Union Bank,34.477872,99.49,0.26,0.25,0.0,53.37
-2026-10,Punjab And Sind Bank,33.532994,98.53,0.67,0.8,0.15,74.32
+2026-10,City Union Bank,34.477872,99.49,0.26,0.25,0.00,53.37
+2026-10,Punjab And Sind Bank,33.532994,98.53,0.67,0.80,0.15,74.32
 2026-10,Ujjivan Small Finance Bank Limited,32.858705,99.63,0.22,0.15,0.07,83.32
-2026-10,Rajasthan Marudhara Gramin Bank,32.573619,98.7,0.81,0.49,0.11,23.61
-2026-10,Karnataka Gramin Bank,32.026106,99.67,0.23,0.1,0.09,67.33
+2026-10,Rajasthan Marudhara Gramin Bank,32.573619,98.70,0.81,0.49,0.11,23.61
+2026-10,Karnataka Gramin Bank,32.026106,99.67,0.23,0.10,0.09,67.33
 2026-10,Chaitanya Godavari Grameena Bank,28.839473,99.09,0.79,0.12,0.04,84.76
-2026-10,Telangana Grameena Bank,25.065435,96.6,1.72,1.69,0.34,50.35
-2026-10,Maharashtra Gramin Bank,20.936028,99.27,0.07,0.66,0.47,76.6
+2026-10,Telangana Grameena Bank,25.065435,96.60,1.72,1.69,0.34,50.35
+2026-10,Maharashtra Gramin Bank,20.936028,99.27,0.07,0.66,0.47,76.60
 2026-10,Dakshin Bihar Gramin Bank (Erstwhile Madhya Bihar Gramin Bank),19.50175,98.31,0.33,1.36,0.84,92.52
 2026-10,ESAF Small Finance Bank Ltd,18.325504,94.26,0.19,5.55,0.65,2.77
-2026-10,Equitas Small Finance Bank,14.728891,98.26,1.5,0.24,0.06,61.8
-2026-11,Yes Bank Ltd.,9863.785202,99.99,0.0,0.0,0.0,
+2026-10,Equitas Small Finance Bank,14.728891,98.26,1.50,0.24,0.06,61.80
+2026-11,Yes Bank Ltd.,9863.785202,99.99,0.00,0.00,0.00,
 2026-11,State Bank of India,2514.30135,99.59,0.19,0.22,0.05,
-2026-11,Axis Bank Ltd.,2414.440706,99.85,0.15,0.0,0.02,
+2026-11,Axis Bank Ltd.,2414.440706,99.85,0.15,0.00,0.02,
 2026-11,HDFC Bank Ltd.,1303.623801,99.77,0.22,0.01,0.01,
 2026-11,Bank of Baroda,664.110045,98.98,0.65,0.37,0.19,
 2026-11,Punjab National Bank,648.199152,99.14,0.33,0.53,0.12,
-2026-11,Union Bank of India,608.370908,99.68,0.13,0.19,0.1,
+2026-11,Union Bank of India,608.370908,99.68,0.13,0.19,0.10,
 2026-11,Canara Bank,588.900336,99.06,0.22,0.72,0.12,
 2026-11,Airtel Payments Bank Limited,552.968788,95.29,4.64,0.06,0.02,
 2026-11,Kotak Mahindra Bank,486.318184,99.12,0.81,0.07,0.02,
 2026-11,ICICI Bank Ltd.,470.672925,99.42,0.53,0.06,0.02,
 2026-11,India Post Payments Bank Limited,427.800121,98.54,1.19,0.27,0.11,
-2026-11,Unity Small Finance Bank Limited,423.755512,99.77,0.0,0.23,0.03,
-2026-11,Indian Bank,356.165362,99.72,0.2,0.08,0.03,
-2026-11,Bank of India,333.588051,98.5,1.33,0.17,0.04,
-2026-11,Federal Bank Ltd.,305.991102,99.7,0.27,0.03,0.01,
-2026-11,Central Bank of India,212.987644,98.8,0.55,0.65,0.24,
+2026-11,Unity Small Finance Bank Limited,423.755512,99.77,0.00,0.23,0.03,
+2026-11,Indian Bank,356.165362,99.72,0.20,0.08,0.03,
+2026-11,Bank of India,333.588051,98.50,1.33,0.17,0.04,
+2026-11,Federal Bank Ltd.,305.991102,99.70,0.27,0.03,0.01,
+2026-11,Central Bank of India,212.987644,98.80,0.55,0.65,0.24,
 2026-11,Indusind Bank Ltd.,211.080014,99.61,0.36,0.03,0.03,
-2026-11,Indian Overseas Bank,205.215322,99.62,0.38,0.01,0.0,
+2026-11,Indian Overseas Bank,205.215322,99.62,0.38,0.01,0.00,
 2026-11,NSDL Payments Bank Limited,181.95966,97.88,1.81,0.31,0.07,
 2026-11,UCO Bank,157.876611,99.33,0.53,0.14,0.03,
-2026-11,Tri O Tech Solutions Private Limited,110.570588,96.5,3.5,0.0,0.0,
-2026-11,Bank of Maharashtra,98.3232,99.35,0.57,0.08,0.0,
+2026-11,Tri O Tech Solutions Private Limited,110.570588,96.50,3.50,0.00,0.00,
+2026-11,Bank of Maharashtra,98.3232,99.35,0.57,0.08,0.00,
 2026-11,IDBI Bank Ltd.,91.575455,98.33,0.49,1.18,0.06,
-2026-11,Fino Payments Bank Ltd.,89.737689,94.51,5.4,0.09,0.02,
+2026-11,Fino Payments Bank Ltd.,89.737689,94.51,5.40,0.09,0.02,
 2026-11,Jio Payments Bank Ltd,76.519062,96.85,2.62,0.53,0.11,
 2026-11,One Mobikwik Systems Limited,73.791866,99.74,0.01,0.25,0.03,
-2026-11,The Jammu & Kashmir Bank Limited,72.486873,99.1,0.76,0.14,0.06,
+2026-11,The Jammu & Kashmir Bank Limited,72.486873,99.10,0.76,0.14,0.06,
 2026-11,Baroda U.P. Bank,70.800355,97.54,0.31,2.15,0.54,
-2026-11,slice Small Finance Bank Limited,69.305054,95.25,4.7,0.05,0.01,
+2026-11,slice Small Finance Bank Limited,69.305054,95.25,4.70,0.05,0.01,
 2026-11,Karnataka Bank Ltd.,68.908213,99.64,0.24,0.12,0.01,
 2026-11,Bandhan Bank Limited,68.022257,99.72,0.15,0.12,0.07,
 2026-11,IDFC Bank Ltd.,63.927011,98.55,1.23,0.22,0.06,
 2026-11,The South Indian Bank Limited,56.925081,99.84,0.14,0.03,0.01,
 2026-11,Karur Vysya Bank,51.015785,99.67,0.19,0.14,0.01,
-2026-11,RBL Bank Ltd.,47.204349,99.81,0.1,0.09,0.03,
+2026-11,RBL Bank Ltd.,47.204349,99.81,0.10,0.09,0.03,
 2026-11,AU Small Finance Bank,46.487521,99.32,0.53,0.15,0.05,
 2026-11,Tamilnad Mercantile Bank Limited,45.677773,98.25,0.87,0.88,0.03,
 2026-11,Kerala Gramin Bank,42.562251,99.18,0.16,0.66,0.34,
 2026-11,City Union Bank,34.758316,99.57,0.24,0.19,0.02,
 2026-11,Punjab And Sind Bank,33.137927,97.36,0.96,1.68,0.39,
-2026-11,Karnataka Gramin Bank,32.709728,99.47,0.34,0.2,0.14,
+2026-11,Karnataka Gramin Bank,32.709728,99.47,0.34,0.20,0.14,
 2026-11,Rajasthan Marudhara Gramin Bank,32.433708,99.21,0.46,0.33,0.09,
 2026-11,Ujjivan Small Finance Bank Limited,32.394349,99.34,0.21,0.45,0.12,
 2026-11,Chaitanya Godavari Grameena Bank,28.158141,98.94,0.85,0.21,0.04,
 2026-11,Telangana Grameena Bank,25.010681,97.97,1.65,0.38,0.09,
 2026-11,Maharashtra Gramin Bank,20.919374,98.72,0.15,1.12,0.41,
 2026-11,Dakshin Bihar Gramin Bank (Erstwhile Madhya Bihar Gramin Bank),19.438569,99.43,0.29,0.28,0.05,
-2026-11,ESAF Small Finance Bank Ltd,17.640825,99.01,0.2,0.78,0.08,
-2026-11,Equitas Small Finance Bank,14.725516,97.07,0.02,1.21,0.4,
+2026-11,ESAF Small Finance Bank Ltd,17.640825,99.01,0.20,0.78,0.08,
+2026-11,Equitas Small Finance Bank,14.725516,97.07,0.02,1.21,0.40,

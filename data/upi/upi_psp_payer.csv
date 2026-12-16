@@ -840,47 +840,47 @@ period,payer_psp,total_volume_in_mn,approved_percent,bd_percent,td_percent
 2026-08,PhonePe Pvt. Ltd,22.809989,100.0,0.0,0.0
 2026-08,India Post Payments Bank Limited,18.787481,100.0,0.0,0.0
 2026-09,Axis Bank Ltd.,9857.62,91.87,8.02,0.12
-2026-09,Yes Bank Ltd.,8952.99,85.8,14.11,0.1
-2026-09,ICICI Bank Ltd.,3064.63,85.76,14.15,0.1
+2026-09,Yes Bank Ltd.,8952.99,85.80,14.11,0.10
+2026-09,ICICI Bank Ltd.,3064.63,85.76,14.15,0.10
 2026-09,HDFC Bank Ltd.,2044.77,91.34,8.61,0.06
 2026-09,State Bank Of India,2035.75,90.79,8.94,0.27
 2026-09,NPCI BHIM Services Ltd (NBSL),272.7,94.94,4.87,0.19
-2026-09,Tri O Tech Solutions Private Limited,224.05,100.0,0.0,0.0
-2026-09,Kotak Mahindra Bank,141.73,100.0,0.0,0.0
+2026-09,Tri O Tech Solutions Private Limited,224.05,100.00,0.00,0.00
+2026-09,Kotak Mahindra Bank,141.73,100.00,0.00,0.00
 2026-09,slice small Finance Bank Limited,85.45,98.34,1.63,0.03
-2026-09,IDFC Bank Ltd.,58.01,99.97,0.03,0.0
-2026-09,NSDL Payments Bank Limited,38,83.59,16.3,0.12
-2026-09,One Mobikwik Systems Limited,31.85,100.0,0.0,0.0
+2026-09,IDFC Bank Ltd.,58.01,99.97,0.03,0.00
+2026-09,NSDL Payments Bank Limited,38,83.59,16.30,0.12
+2026-09,One Mobikwik Systems Limited,31.85,100.00,0.00,0.00
 2026-09,Unity Small Finance Bank Limited,27.87,88.28,11.68,0.03
-2026-09,PhonePe Pvt. Ltd,22.87,100.0,0.0,0.0
-2026-09,India Post Payments Bank Limited,18.55,100.0,0.0,0.0
+2026-09,PhonePe Pvt. Ltd,22.87,100.00,0.00,0.00
+2026-09,India Post Payments Bank Limited,18.55,100.00,0.00,0.00
 2026-10,Axis Bank Ltd.,10509.267172,91.71,8.12,0.17
 2026-10,Yes Bank Ltd.,9538.925436,85.37,14.47,0.15
 2026-10,ICICI Bank Ltd.,3398.394119,86.05,13.83,0.12
 2026-10,HDFC Bank Ltd.,2058.144482,90.73,9.19,0.08
-2026-10,State Bank Of India,2015.73888,89.9,9.74,0.36
-2026-10,NPCI BHIM Services Ltd (NBSL),291.224125,95.03,4.76,0.2
-2026-10,Tri O Tech Solutions Private Limited,245.020556,100.0,0.0,0.0
-2026-10,Kotak Mahindra Bank,156.4345,100.0,0.0,0.0
+2026-10,State Bank Of India,2015.73888,89.90,9.74,0.36
+2026-10,NPCI BHIM Services Ltd (NBSL),291.224125,95.03,4.76,0.20
+2026-10,Tri O Tech Solutions Private Limited,245.020556,100.00,0.00,0.00
+2026-10,Kotak Mahindra Bank,156.4345,100.00,0.00,0.00
 2026-10,slice small Finance Bank Limited,96.678096,98.38,1.58,0.03
-2026-10,IDFC Bank Ltd.,70.797756,99.98,0.02,0.0
+2026-10,IDFC Bank Ltd.,70.797756,99.98,0.02,0.00
 2026-10,NSDL Payments Bank Limited,45.0626,86.42,13.46,0.11
-2026-10,One Mobikwik Systems Limited,35.651828,100.0,0.0,0.0
+2026-10,One Mobikwik Systems Limited,35.651828,100.00,0.00,0.00
 2026-10,Unity Small Finance Bank Limited,29.437906,89.24,10.72,0.04
-2026-10,PhonePe Pvt. Ltd,26.125792,100.0,0.0,0.0
-2026-10,India Post Payments Bank Limited,20.241197,100.0,0.0,0.0
+2026-10,PhonePe Pvt. Ltd,26.125792,100.00,0.00,0.00
+2026-10,India Post Payments Bank Limited,20.241197,100.00,0.00,0.00
 2026-11,Axis Bank Ltd.,10289.807984,91.74,8.17,0.09
-2026-11,Yes Bank Ltd.,9563.924819,85.49,14.41,0.1
+2026-11,Yes Bank Ltd.,9563.924819,85.49,14.41,0.10
 2026-11,ICICI Bank Ltd.,3486.663417,86.48,13.44,0.08
 2026-11,HDFC Bank Ltd.,1784.050185,89.66,10.27,0.07
 2026-11,State Bank of India,1653.184892,88.57,11.28,0.15
 2026-11,NPCI BHIM Services Ltd (NBSL),291.035356,95.08,4.79,0.13
-2026-11,Tri O Tech Solutions Private Limited,239.04522,100.0,0.0,0.0
-2026-11,Kotak Mahindra Bank,150.054372,100.0,0.0,0.0
+2026-11,Tri O Tech Solutions Private Limited,239.04522,100.00,0.00,0.00
+2026-11,Kotak Mahindra Bank,150.054372,100.00,0.00,0.00
 2026-11,slice small Finance Bank Limited,96.112172,98.39,1.59,0.02
-2026-11,NSDL Payments Bank Limited,51.537565,87.11,12.8,0.09
-2026-11,One Mobikwik Systems Limited,33.910984,100.0,0.0,0.0
+2026-11,NSDL Payments Bank Limited,51.537565,87.11,12.80,0.09
+2026-11,One Mobikwik Systems Limited,33.910984,100.00,0.00,0.00
 2026-11,Unity Small Finance Bank Limited,25.922533,88.23,11.73,0.03
-2026-11,PhonePe Pvt. Ltd,25.839925,100.0,0.0,0.0
-2026-11,IDFC Bank Ltd.,25.16539,99.94,0.06,0.0
-2026-11,India Post Payments Bank Limited,18.933411,100.0,0.0,0.0
+2026-11,PhonePe Pvt. Ltd,25.839925,100.00,0.00,0.00
+2026-11,IDFC Bank Ltd.,25.16539,99.94,0.06,0.00
+2026-11,India Post Payments Bank Limited,18.933411,100.00,0.00,0.00

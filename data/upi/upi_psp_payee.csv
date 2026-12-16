@@ -839,17 +839,17 @@ period,payee_psp,total_volume_in_mn,approved_percent,bd_percent,td_percent
 2026-08,Tri O Tech Solutions Private Limited,101.98656,94.0,5.92,0.08
 2026-08,One Mobikwik Systems Limited,76.137455,96.23,3.71,0.06
 2026-08,NPCI BHIM Services Ltd (NBSL),75.138574,96.09,3.85,0.05
-2026-09,Yes Bank Ltd.,14098.31,87.36,12.54,0.1
+2026-09,Yes Bank Ltd.,14098.31,87.36,12.54,0.10
 2026-09,Axis Bank Ltd.,4841.15,91.62,8.26,0.12
 2026-09,ICICI Bank Ltd.,1798.7,92.45,7.43,0.13
 2026-09,HDFC Bank Ltd.,1696.05,93.81,6.08,0.12
 2026-09,State Bank of India,1357.87,95.57,4.27,0.16
-2026-09,Unity Small Finance Bank Limited,433.05,96.86,3.04,0.1
+2026-09,Unity Small Finance Bank Limited,433.05,96.86,3.04,0.10
 2026-09,Airtel Payments Bank Limited,381.55,78.63,21.26,0.11
 2026-09,NSDL Payments Bank Limited,322.97,38.97,60.93,0.11
-2026-09,Federal Bank Ltd.,246.82,97.18,2.7,0.11
-2026-09,Kotak Mahindra Bank,200.91,88.33,11.56,0.1
-2026-09,Indusind Bank Ltd.,126.76,91.76,8.1,0.14
+2026-09,Federal Bank Ltd.,246.82,97.18,2.70,0.11
+2026-09,Kotak Mahindra Bank,200.91,88.33,11.56,0.10
+2026-09,Indusind Bank Ltd.,126.76,91.76,8.10,0.14
 2026-09,Canara Bank,106.19,97.33,2.56,0.11
 2026-09,Tri O Tech Solutions Private Limited,103.06,93.93,5.94,0.13
 2026-09,One Mobikwik Systems Limited,75.7,96.26,3.65,0.09
@@ -858,29 +858,29 @@ period,payee_psp,total_volume_in_mn,approved_percent,bd_percent,td_percent
 2026-10,Axis Bank Ltd.,5194.139768,91.33,8.51,0.16
 2026-10,ICICI Bank Ltd.,2010.052817,92.28,7.56,0.16
 2026-10,HDFC Bank Ltd.,1902.505323,93.78,6.06,0.16
-2026-10,State Bank of India,1279.349248,95.52,4.3,0.18
+2026-10,State Bank of India,1279.349248,95.52,4.30,0.18
 2026-10,Unity Small Finance Bank Limited,520.224587,96.76,3.07,0.17
 2026-10,NSDL Payments Bank Limited,389.708226,42.88,56.99,0.13
 2026-10,Airtel Payments Bank Limited,349.987621,78.16,21.69,0.15
 2026-10,Federal Bank Ltd.,242.040037,97.18,2.63,0.19
 2026-10,Kotak Mahindra Bank,208.399859,85.68,14.18,0.14
 2026-10,Indusind Bank Ltd.,140.912145,92.26,7.58,0.16
-2026-10,Tri O Tech Solutions Private Limited,113.861713,93.82,6.0,0.18
+2026-10,Tri O Tech Solutions Private Limited,113.861713,93.82,6.00,0.18
 2026-10,Canara Bank,112.234605,97.25,2.58,0.17
 2026-10,One Mobikwik Systems Limited,81.138195,96.11,3.75,0.14
 2026-10,RBL Bank Ltd.,78.729657,76.94,22.94,0.12
 2026-11,Yes Bank Ltd.,14349.447054,86.95,12.96,0.09
-2026-11,Axis Bank Ltd.,5078.66805,91.21,8.7,0.09
+2026-11,Axis Bank Ltd.,5078.66805,91.21,8.70,0.09
 2026-11,ICICI Bank Ltd.,2008.138881,92.35,7.57,0.09
 2026-11,HDFC Bank Ltd.,1905.883514,93.42,6.49,0.09
 2026-11,State Bank of India,1171.254003,95.65,4.26,0.09
-2026-11,Unity Small Finance Bank Limited,529.784875,97.02,2.9,0.08
+2026-11,Unity Small Finance Bank Limited,529.784875,97.02,2.90,0.08
 2026-11,NSDL Payments Bank Limited,422.64053,45.29,54.56,0.15
-2026-11,Airtel Payments Bank Limited,323.382058,78.5,21.39,0.11
+2026-11,Airtel Payments Bank Limited,323.382058,78.50,21.39,0.11
 2026-11,Federal Bank Ltd.,220.181174,97.33,2.59,0.08
 2026-11,Kotak Mahindra Bank,207.18788,83.05,16.86,0.09
-2026-11,Indusind Bank Ltd.,132.221224,92.0,7.91,0.09
-2026-11,Tri O Tech Solutions Private Limited,112.918808,93.8,6.1,0.1
+2026-11,Indusind Bank Ltd.,132.221224,92.00,7.91,0.09
+2026-11,Tri O Tech Solutions Private Limited,112.918808,93.80,6.10,0.10
 2026-11,Canara Bank,112.157539,97.35,2.58,0.07
 2026-11,NPCI BHIM Services Ltd (NBSL),79.23476,96.11,3.82,0.07
 2026-11,One Mobikwik Systems Limited,76.429067,96.24,3.68,0.08

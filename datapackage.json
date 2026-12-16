@@ -184,18 +184,6 @@
           {
             "name": "onus_transactions_value_cr",
             "type": "number"
-          },
-          {
-            "name": "upi_application_name",
-            "type": "string"
-          },
-          {
-            "name": "upi_volume_mn",
-            "type": "number"
-          },
-          {
-            "name": "upi_value_cr",
-            "type": "number"
           }
         ]
       }
@@ -204,7 +192,7 @@
       "name": "upi-statewise",
       "path": "data/upi/upi_statewise.csv",
       "title": "State and district statistics",
-      "description": "Volume and value by state (from January 2024) and by district (from March 2026).",
+      "description": "Volume and value by state (from April 2023) and by district (from March 2026).",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -477,6 +465,49 @@
       }
     },
     {
+      "name": "upi-banks-volume-value",
+      "path": "data/upi/upi_banks_volume_value.csv",
+      "title": "Top 50 members by volume and value",
+      "description": "Volume and value for the top 50 UPI member banks.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "bank_name",
+            "type": "string",
+            "title": "Bank Name"
+          },
+          {
+            "name": "volume_mn",
+            "type": "number",
+            "title": "Volume (Mn)"
+          },
+          {
+            "name": "value_cr",
+            "type": "number",
+            "title": "Value (Cr)"
+          },
+          {
+            "name": "is_total",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
       "name": "upi-psp-payer",
       "path": "data/upi/upi_psp_payer.csv",
       "title": "Top 15 payer PSPs",
@@ -570,6 +601,235 @@
             "name": "td_percent",
             "type": "number",
             "title": "TD %"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-chargeback",
+      "path": "data/upi/upi_chargeback.csv",
+      "title": "Chargebacks by beneficiary bank",
+      "description": "Transactions, chargebacks received, re-presented and accepted, per beneficiary bank.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "title": "Code"
+          },
+          {
+            "name": "beneficiary_bank",
+            "type": "string",
+            "title": "Beneficiary Bank"
+          },
+          {
+            "name": "total_txns_during_the_month",
+            "type": "number",
+            "title": "Total txns during the month"
+          },
+          {
+            "name": "cb_ratio",
+            "type": "number",
+            "title": "CB Ratio"
+          },
+          {
+            "name": "chargebacks_received_during_the_month",
+            "type": "number",
+            "title": "Chargeback Received during the month"
+          },
+          {
+            "name": "representment_raised_during_the_month",
+            "type": "number",
+            "title": "Re-presentment Raised during the month"
+          },
+          {
+            "name": "chargebacks_accepted_during_the_month",
+            "type": "number",
+            "title": "Chargeback Accepted during the month"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-credit-line-apps",
+      "path": "data/upi/upi_credit_line_apps.csv",
+      "title": "Credit lines on UPI, by app",
+      "description": "Credit-line-on-UPI transactions per app (from 2025).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_application",
+            "type": "string",
+            "title": "UPI App Name"
+          },
+          {
+            "name": "contribution_value_percent",
+            "type": "number",
+            "title": "% Contribution (Value)*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-credit-line-issuers",
+      "path": "data/upi/upi_credit_line_issuers.csv",
+      "title": "Credit lines on UPI, by issuer",
+      "description": "Credit-line-on-UPI transactions per issuing bank (from 2025).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "issuer_bank",
+            "type": "string",
+            "title": "Issuer Name"
+          },
+          {
+            "name": "contribution_value_percent",
+            "type": "number",
+            "title": "% Contribution (Value)*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-circle-apps",
+      "path": "data/upi/upi_circle_apps.csv",
+      "title": "UPI Circle, by app",
+      "description": "UPI Circle (delegated payments) transactions per app (from 2025).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_application",
+            "type": "string",
+            "title": "UPI Application"
+          },
+          {
+            "name": "contribution_volume_percent",
+            "type": "number",
+            "title": "% Contribution (Volume)*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-bioauth-apps",
+      "path": "data/upi/upi_bioauth_apps.csv",
+      "title": "Biometric authentication, by app",
+      "description": "Biometric-authenticated UPI transactions per app (from 2025).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_application",
+            "type": "string",
+            "title": "UPI Application"
+          },
+          {
+            "name": "contribution_volume_percent",
+            "type": "number",
+            "title": "% Contribution (Volume)*"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-lite-apps",
+      "path": "data/upi/upi_lite_apps.csv",
+      "title": "UPI Lite, by app",
+      "description": "UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app (from 2025).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_application",
+            "type": "string",
+            "title": "UPI App Name"
+          },
+          {
+            "name": "contribution_volume_percent",
+            "type": "number",
+            "title": "% Contribution (Volume)*"
           }
         ]
       }

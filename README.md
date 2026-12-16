@@ -16,13 +16,20 @@ All files are in [`data/upi/`](data/upi). Each row has a `period` column (`YYYY-
 | [`upi_monthly.csv`](data/upi/upi_monthly.csv) | Banks live on UPI, transaction volume (million) and value (crore) per month, from April 2016. | 2016-04 to 2026-11 | 128 |
 | [`upi_p2p_p2m.csv`](data/upi/upi_p2p_p2m.csv) | Monthly person-to-person and person-to-merchant volume and value. | 2022-01 to 2026-11 | 59 |
 | [`upi_apps.csv`](data/upi/upi_apps.csv) | Volume and value per UPI app, split into customer-initiated, B2C, B2B and on-us transactions. | 2022-01 to 2026-11 | 4,538 |
-| [`upi_statewise.csv`](data/upi/upi_statewise.csv) | Volume and value by state (from January 2024) and by district (from March 2026). | 2023-04 to 2026-10 | 7,831 |
+| [`upi_statewise.csv`](data/upi/upi_statewise.csv) | Volume and value by state (from April 2023) and by district (from March 2026). | 2023-04 to 2026-10 | 7,831 |
 | [`upi_mcc.csv`](data/upi/upi_mcc.csv) | P2M volume and value by merchant category code (ISO 18245). | 2022-01 to 2026-11 | 1,829 |
 | [`upi_mcc_other.csv`](data/upi/upi_mcc_other.csv) | Additional merchant categories NPCI reports outside the top-MCC table. | 2024-04 to 2026-11 | 254 |
 | [`upi_banks_remitter.csv`](data/upi/upi_banks_remitter.csv) | Remitter (payer) bank volume, approval, decline and debit-reversal rates. | 2022-01 to 2026-11 | 2,950 |
 | [`upi_banks_beneficiary.csv`](data/upi/upi_banks_beneficiary.csv) | Beneficiary (payee) bank volume, approval and decline rates. | 2022-01 to 2026-11 | 2,950 |
+| [`upi_banks_volume_value.csv`](data/upi/upi_banks_volume_value.csv) | Volume and value for the top 50 UPI member banks. | 2022-01 to 2026-11 | 3,030 |
 | [`upi_psp_payer.csv`](data/upi/upi_psp_payer.csv) | Volume, approval, business-decline and technical-decline rates for the top payer PSP banks. | 2022-01 to 2026-11 | 885 |
 | [`upi_psp_payee.csv`](data/upi/upi_psp_payee.csv) | Volume, approval, business-decline and technical-decline rates for the top payee PSP banks. | 2022-01 to 2026-11 | 885 |
+| [`upi_chargeback.csv`](data/upi/upi_chargeback.csv) | Transactions, chargebacks received, re-presented and accepted, per beneficiary bank. | 2022-01 to 2026-10 | 23,445 |
+| [`upi_credit_line_apps.csv`](data/upi/upi_credit_line_apps.csv) | Credit-line-on-UPI transactions per app (from 2025). | 2026-09 to 2026-11 | 18 |
+| [`upi_credit_line_issuers.csv`](data/upi/upi_credit_line_issuers.csv) | Credit-line-on-UPI transactions per issuing bank (from 2025). | 2026-09 to 2026-11 | 18 |
+| [`upi_circle_apps.csv`](data/upi/upi_circle_apps.csv) | UPI Circle (delegated payments) transactions per app (from 2025). | 2026-09 to 2026-11 | 15 |
+| [`upi_bioauth_apps.csv`](data/upi/upi_bioauth_apps.csv) | Biometric-authenticated UPI transactions per app (from 2025). | 2026-09 to 2026-11 | 50 |
+| [`upi_lite_apps.csv`](data/upi/upi_lite_apps.csv) | UPI Lite (small-value, up to Rs 200 per NPCI) transactions per app (from 2025). | 2026-09 to 2026-11 | 33 |
 <!-- datasets:end -->
 
 Column descriptions, with NPCI's original header text, are in [`datapackage.json`](datapackage.json) (a [Frictionless Data Package](https://datapackage.org/)) and [`data/manifest.json`](data/manifest.json).
