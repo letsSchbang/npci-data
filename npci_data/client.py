@@ -61,15 +61,22 @@ class NPCIClient:
                 status, text = await self._page.evaluate(_FETCH_JS, url)
                 self.calls += 1
                 await asyncio.sleep(self.delay)
+            body = None
             if status == 200:
-                body = json.loads(text)
+                try:
+                    body = json.loads(text)
+                except json.JSONDecodeError:
+                    # Seen on GitHub runners: HTTP 200 with an empty or HTML body. Retry.
+                    last = f"HTTP 200 with non-JSON body ({text[:60]!r})"
+            if isinstance(body, dict):
                 # NPCI returns HTTP 200 with {"status": 404} when a period has no data.
                 if body.get("status") == 404:
                     return None
                 if body.get("status") not in (200, None):
                     raise FetchError(f"{url}: body status {body.get('status')}")
                 return body
-            last = f"HTTP {status}"
+            if status != 200:
+                last = f"HTTP {status}"
             # 403 here means the CDN is rate-limiting us: wait it out, then slow down.
             wait = (30, 90, 180, 300)[attempt] if status == 403 else 5 * (attempt + 1)
             if status == 403:

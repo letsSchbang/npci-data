@@ -26,6 +26,7 @@ MONTH_ABBR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oc
 MONTH_FULL = ["January", "February", "March", "April", "May", "June", "July", "August",
               "September", "October", "November", "December"]
 PAGE_SIZE = 5000
+FAILURES: list[str] = []  # periods that could not be fetched this run
 
 
 def month_range(start: tuple[int, int], end: tuple[int, int]):
@@ -149,12 +150,15 @@ async def update_ecosystem(client, ds, state, today, full, refresh):
         elif p not in have and not (p in empty and p < stale_empty_cutoff):
             todo.append(ym)
 
-    results = await asyncio.gather(*(fetch_ecosystem(client, ds, ym) for ym in todo))
+    results = await asyncio.gather(*(fetch_ecosystem(client, ds, ym) for ym in todo), return_exceptions=True)
     fetched = {}
     labels = load_json(MANIFEST, {}).get(ds.name, {}).get("labels", {})
     fresh_cols = []
     for ym, res in zip(todo, results):
         p = period_str(ym)
+        if isinstance(res, Exception):
+            FAILURES.append(f"{ds.name} {p}: {res}")
+            continue
         if res is None:
             empty.setdefault(p, today.isoformat())
             continue
@@ -186,11 +190,14 @@ async def update_monthly(client, state, today, full):
     columns, rows = read_csv(path)
     current_fy = today.year if today.month >= 4 else today.year - 1
     fys = range(D.PRODUCT_FIRST_FY, current_fy + 1) if (full or not rows) else [current_fy - 1, current_fy]
-    results = await asyncio.gather(*(fetch_product_fy(client, fy) for fy in fys))
+    results = await asyncio.gather(*(fetch_product_fy(client, fy) for fy in fys), return_exceptions=True)
     labels = load_json(MANIFEST, {}).get(ds.name, {}).get("labels", {})
     fetched, fresh_cols = {}, []
     this_month = period_str((today.year, today.month))
-    for res in results:
+    for fy, res in zip(fys, results):
+        if isinstance(res, Exception):
+            FAILURES.append(f"{ds.name} FY{fy}: {res}")
+            continue
         if res is None:
             continue
         cols, new_rows = res
@@ -258,6 +265,15 @@ async def main(argv=None):
         print(f"API calls: {client.calls}")
 
     save(manifest, state)
+
+    # A failed period keeps its previous rows; the next run retries it.
+    for f in FAILURES:
+        print(f"::warning::{f}")
+    if FAILURES:
+        print(f"{len(FAILURES)} periods failed; the rest were saved.")
+    # Many failures means NPCI is blocking or down: fail the job so someone notices.
+    if len(FAILURES) >= 25:
+        sys.exit(1)
 
 
 def save(manifest, state):
