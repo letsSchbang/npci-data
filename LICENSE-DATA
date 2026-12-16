@@ -1,0 +1,15 @@
+Data licence
+
+The files in data/ are made available under the Creative Commons Attribution
+4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope: this licence covers only the contribution of this project, meaning the
+collection, cleaning, normalisation and structure of the files. The underlying
+statistics are published by the National Payments Corporation of India (NPCI)
+at https://www.npci.org.in/. This project claims no ownership of, or rights in,
+NPCI's statistics, and is not affiliated with or endorsed by NPCI.
+
+Attribution: "Source: NPCI (npci.org.in), via letsSchbang/npci-data"
+
+The data is provided as is, without warranty of any kind.

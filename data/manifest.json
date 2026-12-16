@@ -1,0 +1,293 @@
+{
+  "upi_monthly": {
+    "title": "UPI monthly totals",
+    "description": "Banks live on UPI, transaction volume (million) and value (crore) per month, from April 2016.",
+    "file": "data/upi/upi_monthly.csv",
+    "source_page": "https://www.npci.org.in/product/upi/product-statistics",
+    "npci_tab": "product-statistics-upi",
+    "npci_type": null,
+    "rows": 128,
+    "first_period": "2016-04",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "no_of_banks_live_on_upi",
+      "volume_in_mn",
+      "value_in_cr"
+    ],
+    "labels": {
+      "no_of_banks_live_on_upi": "No. of Banks live on UPI",
+      "volume_in_mn": "Volume (In Mn.)",
+      "value_in_cr": "Value (In Cr.)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_p2p_p2m": {
+    "title": "P2P and P2M split",
+    "description": "Monthly person-to-person and person-to-merchant volume and value.",
+    "file": "data/upi/upi_p2p_p2m.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "p2p-and-p2m-transactions",
+    "npci_type": null,
+    "rows": 59,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "total_volume_mn",
+      "total_value_cr",
+      "p_2_p_volume_mn",
+      "p_2_p_value_cr",
+      "p_2_m_volume_mn",
+      "p_2_m_value_cr"
+    ],
+    "labels": {
+      "total_volume_mn": "Total: Volume (In Mn.)",
+      "total_value_cr": "Total: Value (Cr)",
+      "p_2_p_volume_mn": "P2P: Volume (In Mn.)",
+      "p_2_p_value_cr": "P2P: Value (Cr)",
+      "p_2_m_volume_mn": "P2M: Volume (In Mn.)",
+      "p_2_m_value_cr": "P2M: Value (Cr)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_apps": {
+    "title": "UPI apps (TPAP-wise)",
+    "description": "Volume and value per UPI app, split into customer-initiated, B2C, B2B and on-us transactions.",
+    "file": "data/upi/upi_apps.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "upi-apps",
+    "npci_type": null,
+    "rows": 4538,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "application_name",
+      "customer_initiated_transactions_volume_mn",
+      "customer_initiated_transactions_value_cr",
+      "b_2_c_transactions_volume_mn",
+      "b_2_c_transactions_value_cr",
+      "b_2_b_transactions_volume_mn",
+      "b_2_b_transactions_value_cr",
+      "total_volume_mn",
+      "total_value_cr",
+      "onus_transactions_volume_mn",
+      "onus_transactions_value_cr",
+      "upi_application_name",
+      "upi_volume_mn",
+      "upi_value_cr"
+    ],
+    "labels": {
+      "application_name": "Application Name",
+      "customer_initiated_transactions_volume_mn": "Customer Initiated Transactions: Volume (In Mn.)",
+      "customer_initiated_transactions_value_cr": "Customer Initiated Transactions: Value (Cr)",
+      "b_2_c_transactions_volume_mn": "B2C Transactions: Volume (In Mn.)",
+      "b_2_c_transactions_value_cr": "B2C Transactions: Value (Cr)",
+      "b_2_b_transactions_volume_mn": "B2B Transactions: Volume (In Mn.)",
+      "b_2_b_transactions_value_cr": "B2B Transactions: Value (Cr)",
+      "total_volume_mn": "Total: Volume (In Mn.)",
+      "total_value_cr": "Total: Value (Cr)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_psp_payer": {
+    "title": "Top 15 payer PSPs",
+    "description": "Volume, approval, business-decline and technical-decline rates for the top payer PSP banks.",
+    "file": "data/upi/upi_psp_payer.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "top-15-psps",
+    "npci_type": "payer",
+    "rows": 885,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "payer_psp",
+      "total_volume_in_mn",
+      "approved_percent",
+      "bd_percent",
+      "td_percent"
+    ],
+    "labels": {
+      "payer_psp": "Payer PSP",
+      "total_volume_in_mn": "Total Volume (In Mn.)",
+      "approved_percent": "Approved %",
+      "bd_percent": "BD %",
+      "td_percent": "TD %"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_psp_payee": {
+    "title": "Top 15 payee PSPs",
+    "description": "Volume, approval, business-decline and technical-decline rates for the top payee PSP banks.",
+    "file": "data/upi/upi_psp_payee.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "top-15-psps",
+    "npci_type": "payee",
+    "rows": 885,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "payee_psp",
+      "total_volume_in_mn",
+      "approved_percent",
+      "bd_percent",
+      "td_percent"
+    ],
+    "labels": {
+      "payee_psp": "Payee PSP",
+      "total_volume_in_mn": "Total Volume (In Mn.)",
+      "approved_percent": "Approved %",
+      "bd_percent": "BD %",
+      "td_percent": "TD %"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_mcc": {
+    "title": "Merchant categories (top MCCs)",
+    "description": "P2M volume and value by merchant category code (ISO 18245).",
+    "file": "data/upi/upi_mcc.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "mcc",
+    "npci_type": "top-mccs",
+    "rows": 1829,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "type",
+      "mcc",
+      "description",
+      "volume_in_mn",
+      "value_in_cr"
+    ],
+    "labels": {
+      "type": "Type",
+      "mcc": "MCC",
+      "description": "Description",
+      "volume_in_mn": "Volume (in Mn)",
+      "value_in_cr": "Value (in Cr.)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_mcc_other": {
+    "title": "Other prominent merchant categories",
+    "description": "Additional merchant categories NPCI reports outside the top-MCC table.",
+    "file": "data/upi/upi_mcc_other.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "mcc",
+    "npci_type": "other-category",
+    "rows": 254,
+    "first_period": "2024-04",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "segment",
+      "coverage",
+      "volume_in_mn",
+      "value_in_cr"
+    ],
+    "labels": {
+      "segment": "Segment",
+      "coverage": "Coverage",
+      "volume_in_mn": "Volume (in Mn)",
+      "value_in_cr": "Value (in Cr.)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_statewise": {
+    "title": "State and district statistics",
+    "description": "Volume and value by state (from January 2024) and by district (from March 2026).",
+    "file": "data/upi/upi_statewise.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "statewise-statistic",
+    "npci_type": null,
+    "rows": 7831,
+    "first_period": "2023-04",
+    "last_period": "2026-10",
+    "columns": [
+      "period",
+      "state_union_territory",
+      "volume_in_mn",
+      "volume_contribution",
+      "value_in_cr",
+      "value_contribution",
+      "district",
+      "level"
+    ],
+    "labels": {
+      "state_union_territory": "State / Union Territory",
+      "district": "District",
+      "volume_in_mn": "Volume (in Mn )",
+      "volume_contribution": "Volume Contribution (%)",
+      "value_in_cr": "Value (in Cr.)",
+      "value_contribution": "Value Contribution (%)"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_banks_remitter": {
+    "title": "Top 50 remitter banks",
+    "description": "Remitter (payer) bank volume, approval, decline and debit-reversal rates.",
+    "file": "data/upi/upi_banks_remitter.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "top50-member",
+    "npci_type": "remitter",
+    "rows": 2950,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_remitter_banks",
+      "total_volume_in_mn",
+      "approved_percent",
+      "bd_percent",
+      "td_percent",
+      "total_debit_reversal_count_in_mn",
+      "debit_reversal_success_percent",
+      "udir_auto_update_sr_percent",
+      "udir_refund_sr_percent"
+    ],
+    "labels": {
+      "upi_remitter_banks": "UPI Remitter Banks",
+      "total_volume_in_mn": "Total Volume (In Mn.)",
+      "approved_percent": "Approved %",
+      "bd_percent": "BD %",
+      "td_percent": "TD%",
+      "total_debit_reversal_count_in_mn": "Total Debit Reversal Count (In Mn.)",
+      "debit_reversal_success_percent": "Debit Reversal Success %"
+    },
+    "updated": "2026-12-16"
+  },
+  "upi_banks_beneficiary": {
+    "title": "Top 50 beneficiary banks",
+    "description": "Beneficiary (payee) bank volume, approval and decline rates.",
+    "file": "data/upi/upi_banks_beneficiary.csv",
+    "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
+    "npci_tab": "top50-member",
+    "npci_type": "beneficiary",
+    "rows": 2950,
+    "first_period": "2022-01",
+    "last_period": "2026-11",
+    "columns": [
+      "period",
+      "upi_beneficiary_banks",
+      "total_volume_in_mn",
+      "approved_percent",
+      "bd_percent",
+      "td_percent",
+      "deemed_approved_percent",
+      "udir_auto_update_sr_percent"
+    ],
+    "labels": {
+      "upi_beneficiary_banks": "UPI Beneficiary Banks",
+      "total_volume_in_mn": "Total Volume (In Mn.)",
+      "approved_percent": "Approved %",
+      "bd_percent": "BD%",
+      "td_percent": "TD%",
+      "deemed_approved_percent": "Deemed Approved %"
+    },
+    "updated": "2026-12-16"
+  }
+}

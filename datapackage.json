@@ -1,0 +1,578 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "npci-upi-statistics",
+  "title": "NPCI UPI statistics, machine-readable",
+  "description": "Monthly UPI statistics published by NPCI on npci.org.in, collected and cleaned into CSV. Not affiliated with or endorsed by NPCI.",
+  "homepage": "https://github.com/letsSchbang/npci-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 (covers this project's cleaning and structure only)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Payments Corporation of India (NPCI)",
+      "path": "https://www.npci.org.in/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "upi-monthly",
+      "path": "data/upi/upi_monthly.csv",
+      "title": "UPI monthly totals",
+      "description": "Banks live on UPI, transaction volume (million) and value (crore) per month, from April 2016.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/upi/product-statistics"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "no_of_banks_live_on_upi",
+            "type": "number",
+            "title": "No. of Banks live on UPI"
+          },
+          {
+            "name": "volume_in_mn",
+            "type": "number",
+            "title": "Volume (In Mn.)"
+          },
+          {
+            "name": "value_in_cr",
+            "type": "number",
+            "title": "Value (In Cr.)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-p2p-p2m",
+      "path": "data/upi/upi_p2p_p2m.csv",
+      "title": "P2P and P2M split",
+      "description": "Monthly person-to-person and person-to-merchant volume and value.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "total_volume_mn",
+            "type": "number",
+            "title": "Total: Volume (In Mn.)"
+          },
+          {
+            "name": "total_value_cr",
+            "type": "number",
+            "title": "Total: Value (Cr)"
+          },
+          {
+            "name": "p_2_p_volume_mn",
+            "type": "number",
+            "title": "P2P: Volume (In Mn.)"
+          },
+          {
+            "name": "p_2_p_value_cr",
+            "type": "number",
+            "title": "P2P: Value (Cr)"
+          },
+          {
+            "name": "p_2_m_volume_mn",
+            "type": "number",
+            "title": "P2M: Volume (In Mn.)"
+          },
+          {
+            "name": "p_2_m_value_cr",
+            "type": "number",
+            "title": "P2M: Value (Cr)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-apps",
+      "path": "data/upi/upi_apps.csv",
+      "title": "UPI apps (TPAP-wise)",
+      "description": "Volume and value per UPI app, split into customer-initiated, B2C, B2B and on-us transactions.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "application_name",
+            "type": "string",
+            "title": "Application Name"
+          },
+          {
+            "name": "customer_initiated_transactions_volume_mn",
+            "type": "number",
+            "title": "Customer Initiated Transactions: Volume (In Mn.)"
+          },
+          {
+            "name": "customer_initiated_transactions_value_cr",
+            "type": "number",
+            "title": "Customer Initiated Transactions: Value (Cr)"
+          },
+          {
+            "name": "b_2_c_transactions_volume_mn",
+            "type": "number",
+            "title": "B2C Transactions: Volume (In Mn.)"
+          },
+          {
+            "name": "b_2_c_transactions_value_cr",
+            "type": "number",
+            "title": "B2C Transactions: Value (Cr)"
+          },
+          {
+            "name": "b_2_b_transactions_volume_mn",
+            "type": "number",
+            "title": "B2B Transactions: Volume (In Mn.)"
+          },
+          {
+            "name": "b_2_b_transactions_value_cr",
+            "type": "number",
+            "title": "B2B Transactions: Value (Cr)"
+          },
+          {
+            "name": "total_volume_mn",
+            "type": "number",
+            "title": "Total: Volume (In Mn.)"
+          },
+          {
+            "name": "total_value_cr",
+            "type": "number",
+            "title": "Total: Value (Cr)"
+          },
+          {
+            "name": "onus_transactions_volume_mn",
+            "type": "number"
+          },
+          {
+            "name": "onus_transactions_value_cr",
+            "type": "number"
+          },
+          {
+            "name": "upi_application_name",
+            "type": "string"
+          },
+          {
+            "name": "upi_volume_mn",
+            "type": "number"
+          },
+          {
+            "name": "upi_value_cr",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-statewise",
+      "path": "data/upi/upi_statewise.csv",
+      "title": "State and district statistics",
+      "description": "Volume and value by state (from January 2024) and by district (from March 2026).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "state_union_territory",
+            "type": "string",
+            "title": "State / Union Territory"
+          },
+          {
+            "name": "volume_in_mn",
+            "type": "number",
+            "title": "Volume (in Mn )"
+          },
+          {
+            "name": "volume_contribution",
+            "type": "number",
+            "title": "Volume Contribution (%)"
+          },
+          {
+            "name": "value_in_cr",
+            "type": "number",
+            "title": "Value (in Cr.)"
+          },
+          {
+            "name": "value_contribution",
+            "type": "number",
+            "title": "Value Contribution (%)"
+          },
+          {
+            "name": "district",
+            "type": "string",
+            "title": "District"
+          },
+          {
+            "name": "level",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-mcc",
+      "path": "data/upi/upi_mcc.csv",
+      "title": "Merchant categories (top MCCs)",
+      "description": "P2M volume and value by merchant category code (ISO 18245).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "title": "Type"
+          },
+          {
+            "name": "mcc",
+            "type": "string",
+            "title": "MCC"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "title": "Description"
+          },
+          {
+            "name": "volume_in_mn",
+            "type": "number",
+            "title": "Volume (in Mn)"
+          },
+          {
+            "name": "value_in_cr",
+            "type": "number",
+            "title": "Value (in Cr.)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-mcc-other",
+      "path": "data/upi/upi_mcc_other.csv",
+      "title": "Other prominent merchant categories",
+      "description": "Additional merchant categories NPCI reports outside the top-MCC table.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "title": "Segment"
+          },
+          {
+            "name": "coverage",
+            "type": "string",
+            "title": "Coverage"
+          },
+          {
+            "name": "volume_in_mn",
+            "type": "number",
+            "title": "Volume (in Mn)"
+          },
+          {
+            "name": "value_in_cr",
+            "type": "number",
+            "title": "Value (in Cr.)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-banks-remitter",
+      "path": "data/upi/upi_banks_remitter.csv",
+      "title": "Top 50 remitter banks",
+      "description": "Remitter (payer) bank volume, approval, decline and debit-reversal rates.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_remitter_banks",
+            "type": "string",
+            "title": "UPI Remitter Banks"
+          },
+          {
+            "name": "total_volume_in_mn",
+            "type": "number",
+            "title": "Total Volume (In Mn.)"
+          },
+          {
+            "name": "approved_percent",
+            "type": "number",
+            "title": "Approved %"
+          },
+          {
+            "name": "bd_percent",
+            "type": "number",
+            "title": "BD %"
+          },
+          {
+            "name": "td_percent",
+            "type": "number",
+            "title": "TD%"
+          },
+          {
+            "name": "total_debit_reversal_count_in_mn",
+            "type": "number",
+            "title": "Total Debit Reversal Count (In Mn.)"
+          },
+          {
+            "name": "debit_reversal_success_percent",
+            "type": "number",
+            "title": "Debit Reversal Success %"
+          },
+          {
+            "name": "udir_auto_update_sr_percent",
+            "type": "number"
+          },
+          {
+            "name": "udir_refund_sr_percent",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-banks-beneficiary",
+      "path": "data/upi/upi_banks_beneficiary.csv",
+      "title": "Top 50 beneficiary banks",
+      "description": "Beneficiary (payee) bank volume, approval and decline rates.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "upi_beneficiary_banks",
+            "type": "string",
+            "title": "UPI Beneficiary Banks"
+          },
+          {
+            "name": "total_volume_in_mn",
+            "type": "number",
+            "title": "Total Volume (In Mn.)"
+          },
+          {
+            "name": "approved_percent",
+            "type": "number",
+            "title": "Approved %"
+          },
+          {
+            "name": "bd_percent",
+            "type": "number",
+            "title": "BD%"
+          },
+          {
+            "name": "td_percent",
+            "type": "number",
+            "title": "TD%"
+          },
+          {
+            "name": "deemed_approved_percent",
+            "type": "number",
+            "title": "Deemed Approved %"
+          },
+          {
+            "name": "udir_auto_update_sr_percent",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-psp-payer",
+      "path": "data/upi/upi_psp_payer.csv",
+      "title": "Top 15 payer PSPs",
+      "description": "Volume, approval, business-decline and technical-decline rates for the top payer PSP banks.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "payer_psp",
+            "type": "string",
+            "title": "Payer PSP"
+          },
+          {
+            "name": "total_volume_in_mn",
+            "type": "number",
+            "title": "Total Volume (In Mn.)"
+          },
+          {
+            "name": "approved_percent",
+            "type": "number",
+            "title": "Approved %"
+          },
+          {
+            "name": "bd_percent",
+            "type": "number",
+            "title": "BD %"
+          },
+          {
+            "name": "td_percent",
+            "type": "number",
+            "title": "TD %"
+          }
+        ]
+      }
+    },
+    {
+      "name": "upi-psp-payee",
+      "path": "data/upi/upi_psp_payee.csv",
+      "title": "Top 15 payee PSPs",
+      "description": "Volume, approval, business-decline and technical-decline rates for the top payee PSP banks.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "NPCI",
+          "path": "https://www.npci.org.in/product/ecosystem-statistics/upi"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Month the figures refer to (YYYY-MM)"
+          },
+          {
+            "name": "payee_psp",
+            "type": "string",
+            "title": "Payee PSP"
+          },
+          {
+            "name": "total_volume_in_mn",
+            "type": "number",
+            "title": "Total Volume (In Mn.)"
+          },
+          {
+            "name": "approved_percent",
+            "type": "number",
+            "title": "Approved %"
+          },
+          {
+            "name": "bd_percent",
+            "type": "number",
+            "title": "BD %"
+          },
+          {
+            "name": "td_percent",
+            "type": "number",
+            "title": "TD %"
+          }
+        ]
+      }
+    }
+  ]
+}

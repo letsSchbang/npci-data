@@ -1,0 +1,58 @@
+name: Update NPCI data
+
+on:
+  schedule:
+    # Mondays and Thursdays, 04:17 UTC (09:47 IST). NPCI publishes monthly
+    # totals in the first days of a month and most ecosystem tables mid-month.
+    - cron: "17 4 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Refetch every period (slow)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Fetch from npci.org.in
+        run: python -m npci_data.update ${{ inputs.full && '--full' || '' }}
+
+      - name: Validate
+        run: python scripts/validate.py
+
+      - name: Rebuild docs
+        run: python scripts/build_docs.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "npci-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ datapackage.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Data update $(date -u +%Y-%m-%d)"
+            git push
+          fi
