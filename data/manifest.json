@@ -318,9 +318,9 @@
     "source_page": "https://www.npci.org.in/product/ecosystem-statistics/upi",
     "npci_tab": "chargeback",
     "npci_type": null,
-    "rows": 23445,
+    "rows": 23757,
     "first_period": "2022-01",
-    "last_period": "2026-10",
+    "last_period": "2026-11",
     "columns": [
       "period",
       "code",
@@ -340,7 +340,7 @@
       "representment_raised_during_the_month": "Re-presentment Raised during the month",
       "chargebacks_accepted_during_the_month": "Chargeback Accepted during the month"
     },
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "upi_credit_line_apps": {
     "title": "Credit lines on UPI, by app",

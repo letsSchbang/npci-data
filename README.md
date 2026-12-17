@@ -24,7 +24,7 @@ All files are in [`data/upi/`](data/upi). Each row has a `period` column (`YYYY-
 | [`upi_banks_volume_value.csv`](data/upi/upi_banks_volume_value.csv) | Volume and value for the top 50 UPI member banks. | 2022-01 to 2026-11 | 3,030 |
 | [`upi_psp_payer.csv`](data/upi/upi_psp_payer.csv) | Volume, approval, business-decline and technical-decline rates for the top payer PSP banks. | 2022-01 to 2026-11 | 885 |
 | [`upi_psp_payee.csv`](data/upi/upi_psp_payee.csv) | Volume, approval, business-decline and technical-decline rates for the top payee PSP banks. | 2022-01 to 2026-11 | 885 |
-| [`upi_chargeback.csv`](data/upi/upi_chargeback.csv) | Transactions, chargebacks received, re-presented and accepted, per beneficiary bank. | 2022-01 to 2026-10 | 23,445 |
+| [`upi_chargeback.csv`](data/upi/upi_chargeback.csv) | Transactions, chargebacks received, re-presented and accepted, per beneficiary bank. | 2022-01 to 2026-11 | 23,757 |
 | [`upi_credit_line_apps.csv`](data/upi/upi_credit_line_apps.csv) | Credit-line-on-UPI transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 18 |
 | [`upi_credit_line_issuers.csv`](data/upi/upi_credit_line_issuers.csv) | Credit-line-on-UPI transactions per issuing bank. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 18 |
 | [`upi_circle_apps.csv`](data/upi/upi_circle_apps.csv) | UPI Circle (delegated payments) transactions per app. NPCI only serves recent months; this repo keeps each month once fetched. | 2026-09 to 2026-11 | 15 |

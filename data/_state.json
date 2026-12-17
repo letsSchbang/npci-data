@@ -36,9 +36,7 @@
     }
   },
   "upi_chargeback": {
-    "empty": {
-      "2026-11": "2026-12-16"
-    }
+    "empty": {}
   },
   "upi_circle_apps": {
     "empty": {
