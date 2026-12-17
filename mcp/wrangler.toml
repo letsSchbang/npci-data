@@ -1,0 +1,18 @@
+name = "npci-upi-mcp"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[vars]
+GITHUB_REPO = "letsSchbang/npci-data"
+GITHUB_WORKFLOW = "update.yml"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "npci-upi"
+database_id = "3638755e-6334-4901-bd68-9f07f7ab70c8"
+
+# Secrets (set with: npx wrangler secret put NAME)
+#   MCP_KEY       key clients send as "Authorization: Bearer <key>"; delete it to open the server
+#   GITHUB_TOKEN  fine-grained token with Actions: write on the repo (for refresh_from_npci)

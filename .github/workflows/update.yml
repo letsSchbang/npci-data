@@ -23,6 +23,10 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      # Set the MCP_KEY repo secret to reload the connector's database after each run.
+      MCP_KEY: ${{ secrets.MCP_KEY }}
+      MCP_URL: ${{ vars.MCP_URL || 'https://npci-upi-mcp.npci-upi.workers.dev' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -56,3 +60,14 @@ jobs:
             git commit -m "Data update $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      - name: Reload connector database
+        if: env.MCP_KEY != ''
+        run: |
+          python mcp/build_sql.py
+          for f in mcp/sql/*.sql; do
+            for i in 1 2 3 4; do
+              curl -fsS -X POST "$MCP_URL/admin/load" -H "Authorization: Bearer $MCP_KEY" --data-binary @"$f" && echo " $f" && break
+              [ $i = 4 ] && exit 1; sleep 10
+            done
+          done
