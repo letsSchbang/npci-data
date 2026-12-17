@@ -11,6 +11,10 @@ on:
         description: "Refetch every period (slow)"
         type: boolean
         default: false
+      reload_all:
+        description: "Reload every table into the connector (uses ~100k of D1's free daily writes)"
+        type: boolean
+        default: false
       retry:
         description: "Set by the workflow itself when it retries on a new runner"
         type: boolean
@@ -68,10 +72,14 @@ jobs:
         run: python scripts/build_docs.py
 
       - name: Commit changes
+        id: commit
         run: |
           git config user.name "npci-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ datapackage.json README.md
+          # Tables whose CSV changed: only these get reloaded into the connector.
+          changed=$(git diff --cached --name-only -- 'data/upi/*.csv' | xargs -r -n1 basename | sed 's/\.csv$//' | tr '\n' ' ')
+          echo "tables=$changed" >> "$GITHUB_OUTPUT"
           if git diff --cached --quiet; then
             echo "No changes."
           else
@@ -80,15 +88,31 @@ jobs:
           fi
 
       - name: Reload connector database
-        if: env.MCP_KEY != ''
+        # D1's free plan allows 100k row writes a day and a full reload is ~98k,
+        # so load only the tables that changed (or all, when asked).
+        if: env.MCP_KEY != '' && (steps.commit.outputs.tables != '' || inputs.reload_all)
+        env:
+          TABLES: ${{ inputs.reload_all && '*' || steps.commit.outputs.tables }}
         run: |
           python mcp/build_sql.py
-          for f in mcp/sql/*.sql; do
-            for i in 1 2 3 4; do
-              curl -fsS -X POST "$MCP_URL/admin/load" -H "Authorization: Bearer $MCP_KEY" --data-binary @"$f" && echo " $f" && break
-              [ $i = 4 ] && exit 1; sleep 10
+          files=""
+          if [ "$TABLES" = "*" ]; then files=$(ls mcp/sql/*.sql); else for t in $TABLES; do files="$files mcp/sql/$t.sql"; done; fi
+          # Back off on a failed batch, keep
+          # going with the other tables, and fail at the end if any is left.
+          failed=""
+          for f in $files; do
+            done_ok=""
+            for wait in 0 15 30 60 120; do
+              sleep "$wait"
+              if out=$(curl -sS --fail-with-body -X POST "$MCP_URL/admin/load" -H "Authorization: Bearer $MCP_KEY" --data-binary @"$f" 2>&1); then
+                echo "$out $f"; done_ok=1; break
+              fi
+              echo "  retrying $f: $out"
             done
+            [ -n "$done_ok" ] || failed="$failed $f"
+            sleep 2
           done
+          if [ -n "$failed" ]; then echo "::error::Could not load:$failed"; exit 1; fi
 
   retry:
     # One more attempt from a different runner (different IP) when NPCI blocked this one.
