@@ -28,6 +28,14 @@ class FetchError(RuntimeError):
     pass
 
 
+class Blocked(FetchError):
+    """NPCI's CDN rejects this machine outright; retrying from here is pointless."""
+
+
+REJECTED = "Request Rejected"  # title of the CDN's block page
+MAX_REJECTED = 12  # rejections in a row, across fresh sessions, before we give up
+
+
 class NPCIClient:
     def __init__(self, start_page: str, delay: float = 2.0, concurrency: int = 1):
         self.start_page = start_page
@@ -38,15 +46,41 @@ class NPCIClient:
         # (seen: a December revision hidden behind a cached copy from the 1st).
         # Request headers do not bypass it; a per-run query token does.
         self.run_token = str(int(time.time()))
+        self.ok = 0  # successful API calls
+        self.rejected_streak = 0
+        self.blocked = False
+        self._renewing = None
 
     async def __aenter__(self):
         self._pw = await async_playwright().start()
         self._browser = await self._pw.chromium.launch(headless=True)
-        self._page = await self._browser.new_page()
+        self._context = None
+        await self._open_session()
+        return self
+
+    async def _open_session(self):
+        """Open the public page in a new browser context (new cookies)."""
+        if self._context is not None:
+            await self._context.close()
+        self._context = await self._browser.new_context()
+        self._page = await self._context.new_page()
         resp = await self._page.goto(self.start_page, wait_until="domcontentloaded", timeout=90_000)
         if resp is None or resp.status != 200:
             raise FetchError(f"Could not open {self.start_page}: HTTP {resp.status if resp else 'none'}")
-        return self
+        # Let the page's own scripts run, as they would for a visitor.
+        await self._page.wait_for_timeout(5_000)
+
+    async def _renew_session(self):
+        """Start one fresh session even when several requests ask at once."""
+        if self._renewing is None:
+            async def run():
+                try:
+                    print("  CDN rejected the session; opening a fresh one", flush=True)
+                    await self._open_session()
+                finally:
+                    self._renewing = None
+            self._renewing = asyncio.ensure_future(run())
+        await asyncio.shield(self._renewing)
 
     async def __aexit__(self, *exc):
         await self._browser.close()
@@ -57,6 +91,8 @@ class NPCIClient:
         url = f"/api/{path}?{urlencode({**params, '_': self.run_token})}"
         last = None
         for attempt in range(retries):
+            if self.blocked:
+                raise Blocked(f"{BASE}{url}: skipped, NPCI is rejecting this machine")
             async with self.sem:
                 status, text = await self._page.evaluate(_FETCH_JS, url)
                 self.calls += 1
@@ -68,7 +104,19 @@ class NPCIClient:
                 except json.JSONDecodeError:
                     # Seen on GitHub runners: HTTP 200 with an empty or HTML body. Retry.
                     last = f"HTTP 200 with non-JSON body ({text[:60]!r})"
+            if REJECTED in (text or "")[:300]:
+                # The CDN's block page. A new session sometimes clears it; if it
+                # keeps coming back, NPCI is blocking this IP: stop early.
+                last = "CDN block page (Request Rejected)"
+                self.rejected_streak += 1
+                if self.rejected_streak >= MAX_REJECTED:
+                    self.blocked = True
+                    raise Blocked(f"{BASE}{url}: {last}")
+                await self._renew_session()
+                continue
             if isinstance(body, dict):
+                self.rejected_streak = 0
+                self.ok += 1
                 # NPCI returns HTTP 200 with {"status": 404} when a period has no data.
                 if body.get("status") == 404:
                     return None

@@ -11,6 +11,10 @@ on:
         description: "Refetch every period (slow)"
         type: boolean
         default: false
+      retry:
+        description: "Set by the workflow itself when it retries on a new runner"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,14 +27,16 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      blocked: ${{ steps.fetch.outputs.blocked }}
     env:
       # Set the MCP_KEY repo secret to reload the connector's database after each run.
       MCP_KEY: ${{ secrets.MCP_KEY }}
       MCP_URL: ${{ vars.MCP_URL || 'https://npci-upi-mcp.npci-upi.workers.dev' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -41,7 +47,19 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Fetch from npci.org.in
-        run: python -m npci_data.update ${{ inputs.full && '--full' || '' }}
+        id: fetch
+        # npci.org.in sometimes rejects a runner's IP outright (exit code 75).
+        # Try three times, five minutes apart; the retry job below then starts
+        # one more run on a new runner.
+        run: |
+          for i in 1 2 3; do
+            python -m npci_data.update ${{ inputs.full && '--full' || '' }} && exit 0
+            code=$?
+            [ "$code" -ne 75 ] && exit "$code"
+            if [ "$i" -lt 3 ]; then echo "Blocked by NPCI; trying again in 5 minutes."; sleep 300; fi
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          exit 75
 
       - name: Validate
         run: python scripts/validate.py
@@ -71,3 +89,16 @@ jobs:
               [ $i = 4 ] && exit 1; sleep 10
             done
           done
+
+  retry:
+    # One more attempt from a different runner (different IP) when NPCI blocked this one.
+    needs: update
+    if: failure() && needs.update.outputs.blocked == 'true' && !inputs.retry
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Start a new run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml -R "$GITHUB_REPOSITORY" --ref main -f retry=true -f full=${{ inputs.full && 'true' || 'false' }}

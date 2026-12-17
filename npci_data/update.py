@@ -289,6 +289,7 @@ async def main(argv=None):
             print(f"{ds.name}: {res['rows']} rows, {entry['first_period']}..{entry['last_period']}, "
                   f"{'changed' if res['changed'] else 'unchanged'} ({res['fetched']} periods checked)")
         print(f"API calls: {client.calls}")
+        blocked = client.blocked
 
     save(manifest, state)
 
@@ -297,6 +298,10 @@ async def main(argv=None):
         print(f"::warning::{f}")
     if FAILURES:
         print(f"{len(FAILURES)} periods failed; the rest were saved.")
+    if blocked:
+        # Exit code 75 tells the workflow to try again from a new runner (new IP).
+        print("::error::npci.org.in rejected every request from this runner (CDN block page).")
+        sys.exit(75)
     # Many failures means NPCI is blocking or down: fail the job so someone notices.
     if len(FAILURES) >= 25:
         sys.exit(1)
